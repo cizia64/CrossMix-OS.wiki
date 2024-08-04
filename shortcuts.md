@@ -1,0 +1,119 @@
+<a name="page-top"></a>
+
+## From MainUI
+
+
+<table align="center">
+    <tr>
+        <th>Button combination</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td><kbd>START</kbd></td>
+        <td>Switch between cover flow view and grid view</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd></td>
+        <td>Search through all your games (also accessible via the menu button).</td>
+    </tr>
+    <tr>
+        <td><kbd>MENU</kbd> <sup>(on Game/Best/Apps list)</sup></td>
+        <td>Select "edit" to hide unwanted items.</td>
+    </tr>
+    <tr>
+        <td><kbd>MENU</kbd> <sup>(during boot sequence)</sup></td>
+        <td>Cancel resume at boot (press until the 3 blue LED flashes)</td>
+    </tr>
+    <tr>
+        <td colspan=2>
+                                                                                                                                                                                                  
+        </td>
+    </tr>
+    </tbody>
+</table>
+
+## General Controls
+
+
+<table align="center">
+    <tr>
+        <th>Button combination</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td><kbd>START</kbd> + <kbd>L/R</kbd></td>
+        <td>Change screen brightness at any time.</td>
+    </tr>
+    <tr>
+        <td><kbd>FN key ON</kbd> <sup>(on= to the right)</sup></td>
+        <td>Set CPU speed to maximum performance (customizable in "Fnkey setting" app).</td>
+    </tr>
+    <tr>
+        <td colspan=2>
+                                                                                                                                                                                                  
+        </td>
+    </tr>
+    </tbody>
+</table>
+
+## In-game
+
+<table align="center">
+    <tr>
+        <th>Button combination</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td><kbd>MENU</kbd> + <kbd>POWER</kbd> <sup>3 seconds</sup></td>
+        <td>Force exit the current game or app (useful in case of crash/freeze)</td>
+    </tr>
+    <tr>
+        <td><kbd>POWER</kbd> <sup>Long press</sup></td>
+        <td>Save and power off (available if "Resume at boot" is enabled in the System Tools app).</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>START</kbd></td>
+        <td>Save and exit to MainUI</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>L</kbd></td>
+        <td>Rewind (requires enabling in Retroarch, impacts performance)</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>R</kbd></td>
+        <td>Toggle fast forward</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>L2</kbd></td>
+        <td>Load state</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>R2</kbd></td>
+        <td>Save state</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></td>
+        <td>Select save slot</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>UP</kbd></td>
+        <td>Triggers a Retroarch screenshot</td>
+    </tr>
+    <tr>
+        <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
+        <td>Toggle FPS display (Frame per second)</td>
+    </tr>
+    <tr>
+        <td colspan=2>
+                                                                                                                                                                                                  
+        </td>
+    </tr>
+</table>
+
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+
+| Previous: [[Apps]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[FAQ]]
+|---------------------------|---------------------------|---------------------------|
+
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
