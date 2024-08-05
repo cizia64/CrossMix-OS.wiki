@@ -241,7 +241,7 @@
   - [**Coleco - ColecoVision**](#coleco---colecovision)
   - [**Commodore 64/VIC-20/PET**](#commodore-64vic-20pet)
   - [**Commodore - Amiga \& Amiga CD32**  ✔](#commodore---amiga--amiga-cd32--)
-  - [Commodore - Amiga CD32 (uae4arm) ⚠](#commodore---amiga-cd32-uae4arm-)
+  - [Commodore - Amiga CD32](#commodore---amiga-cd32)
   - [**Fairchild Channel F**](#fairchild-channel-f)
   - [**General Consumer Electronics - Vectrex**](#general-consumer-electronics---vectrex)
   - [**Magnavox Odyssey 2**](#magnavox-odyssey-2)
@@ -649,7 +649,7 @@ Arcade emulators are integrated in CrossMix as follows:
 </td></table>
 
 
-### Commodore - Amiga CD32 (uae4arm) ⚠
+### Commodore - Amiga CD32
 
 <table><td><br/>
 
