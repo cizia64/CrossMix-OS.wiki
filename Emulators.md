@@ -633,8 +633,8 @@ Arcade emulators are integrated in CrossMix as follows:
 
 - Alias: Amiga CD32
 - Emulator: **lr-puae**
-- Rom Folder: `AMIGA`
-- Extensions: `.adf` `.hdf` `.lha` `.zip` (For CD32: `.bin/.cue` `.iso`)
+- Rom Folder: `AMIGA`/`AMIGACD`
+- Extensions: `.adf` `.hdf` `.lha` `.zip` (For CD32: `.bin/.cue` `.iso` `.chd`)
 - Bios: `kick33180.A500`, `kick34005.A500`, `kick34005.CDTV`, `kick37175.A500`, `kick37350.A600`, `kick39106.A1200`, `kick39106.A4000`, `kick40060.CD32`, `kick40060.CD32.ext`, `kick40063.A600`, `kick40068.A1200`, and `kick40068.A4000`
 > **Notes**  
 > For maximum compatibility add ALL above ‘kickstart roms’ to the `/BIOS` folder and ensure they are named exactly as detailed (lowercase).
@@ -647,21 +647,6 @@ Arcade emulators are integrated in CrossMix as follows:
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
-
-
-### Commodore - Amiga CD32
-
-<table><td><br/>
-
-- Emulator: **lr-puae**
-- Rom Folder: `AMIGACD`
-- Extensions: `.bin/.cue` `.ccd` `.lha` `.nrg` `.mds` `.iso` `.m3u` `.chd`
-- Bios: `kick33180.A500` and `kick34005.A500` and `kick40068.A1200`  
-> See [this link](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) for more details.
-
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-</td></table>
-
 
 ### **Fairchild Channel F**
 
