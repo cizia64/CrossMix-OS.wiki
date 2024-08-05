@@ -73,7 +73,7 @@
 ## 🔧 [Advanced Guides](./Advanced-Guides)
 <details><summary>Guides</summary>
 
-- <details><summary>Advanced USers</summary>
+- <details><summary>Advanced Users</summary>
 
     * [TrimUI "Best" collection](Advanced-Guides#trimui-best-collection)
     * [Converting CD games to CHD](Advanced-Guides#converting-cd-games-to-chd)
@@ -91,7 +91,7 @@
 
     * [Help on theme creation](Advanced-Guides#help-on-theme-creation)
     * [Create a new icon pack](Advanced-Guides#create-a-new-icon-pack)
-    * [Create a new Background Pack](#create-a-new-background-pack)
+    * [Create a new Background Pack](Advanced-Guides#create-a-new-background-pack)
     * [Create a new bootlogo](Advanced-Guides#create-a-new-bootlogo)
     * [Themes packs](Advanced-Guides#themes-packs)
     * [Create a new overlays](Advanced-Guides#How-to-create-a-new-Overlay)
