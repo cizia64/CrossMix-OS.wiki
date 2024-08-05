@@ -35,41 +35,41 @@
 
 ![Consoles](https://user-images.githubusercontent.com/98862735/177056397-e0f7ec2d-adbd-4862-9361-ac2df58ce8d8.png)
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Atari | [2600](#Atari-2600)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI2600.png" width="60"> | `ATARI2600` | stella_libretro ⭐ | <details><summary>ext. list</summary> `a26,bin,rom`</details> | None
-Atari | [5200](#Atari-5200)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI5200.png" width="60"> | `ATARI5200` | a5200_libretro ⭐ | <details><summary>ext. list</summary> `a52,bin,rom`</details> | <details><summary>Bios list</summary> 5200.rom<br>ATARIBAS.ROM</details>
-Atari | [7800](#Atari-7800)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI7800.png" width="60"> | `ATARI7800` | prosystem_libretro ⭐ | <details><summary>ext. list</summary> `a78,bin,rom`</details> | <details><summary>Bios list</summary> 7800 BIOS (U).rom</details>
-Coleco | [Colecovision](#Colecovision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/COLECO.png" width="60"> | `COLECO` | bluemsx_libretro ⭐ | <details><summary>ext. list</summary> `col,rom,bin`</details> | <details><summary>Bios list</summary> coleco.rom</details>
-Coleco | [Colecovision](#Colecovision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/COLSGM.png" width="60"> | `COLSGM` | gearcoleco_libretro ⭐ | <details><summary>ext. list</summary> `col,rom,bin`</details> | None
-DIY | [Uzebox](#Uzebox)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/UZEBOX.png" width="60"> | `UZEBOX` | uzem_libretro ⭐ | <details><summary>ext. list</summary> `uze`</details> | None
-Fairchild | [Channel F](#Channel-F)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CHANNELF.png" width="60"> | `CHANNELF` | freechaf_libretro ⭐ | <details><summary>ext. list</summary> `bin`</details> | <details><summary>Bios list</summary> sl31253.bin<br>sl31254.bin<br>sl90025.bin</details>
-GCE | [Vectrex](#Vectrex)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VECTREX.png" width="60"> | `VECTREX` | vecx_libretro ⭐ | <details><summary>ext. list</summary> `vec,bin,gam`</details> | None
-Magnavox | [Videopac G7000](#Videopac-G7000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOPAC.png" width="60"> | `VIDEOPAC` | o2em_libretro ⭐ | <details><summary>ext. list</summary> `bin`</details> | <details><summary>Bios list</summary> o2rom.bin<br>g7400.bin (maybe, c52.bin and jopac.bin)</details>
-Mattel | [Intellivision](#Intellivision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/INTELLIVISION.png" width="60"> | `INTELLIVISION` | freeintv_libretro ⭐ | <details><summary>ext. list</summary> `bin,int,rom`</details> | <details><summary>Bios list</summary> exec.bin<br>grom.bin</details>
-NEC | [PC Engine](#PC-Engine)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PCE.png" width="60"> | `PCE` | mednafen_pce_fast_libretro ⭐ | <details><summary>ext. list</summary> `pce,sgx`</details> | None
-NEC | [PC Engine CD-Rom](#PC-Engine-CD-Rom)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PCECD.png" width="60"> | `PCECD` | mednafen_pce_fast_libretro ⭐ | <details><summary>ext. list</summary> `pce,cue,ccd,chd,iso,sgx`</details> | <details><summary>Bios list</summary> syscard3.pce</details>
-NEC | [PC Engine SuperGrafx](#PC-Engine-SuperGrafx)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SFX.png" width="60"> | `SFX` | mednafen_supergrafx_libretro ⭐ | <details><summary>ext. list</summary> `pce,cue,ccd,sgx`</details> | <details><summary>Bios list</summary> syscard3.pce</details>
-NEC | [PC-FX](#PC-FX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PCFX.png" width="60"> | `PCFX` | mednafen_pcfx_libretro ⭐ | <details><summary>ext. list</summary> `bin,chd,ccd,img,sub,cue`</details> | <details><summary>Bios list</summary> pcfx.rom</details>
-Nintendo | [Family Computer Disk System](#Family-Computer-Disk-System)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FDS.png" width="60"> | `FDS` | fceumm_libretro ⭐ | <details><summary>ext. list</summary> `fds,nes,bin`</details> | <details><summary>Bios list</summary> disksys.rom</details>
-Nintendo | [NES](#NES)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FC.png" width="60"> | `FC` | fceumm_libretro ⭐ nestopia_libretro, quicknes_libretro, mesen_libretro | <details><summary>ext. list</summary> `nes,fds,fig,bin,unf`</details> | None
-Nintendo | [Nintendo 64](#Nintendo-64)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/N64.png" width="60"> | `N64` | parallel_n64_libretro, mupen64plus_libretro, mupen64plus standalone | <details><summary>ext. list</summary> `n64,v64,z64`</details> | None
-Nintendo | [Nintendo 64DD](#Nintendo-64DD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/N64DD.png" width="60"> | `N64DD` | mupen64plus standalone | <details><summary>ext. list</summary> `ndd`</details> | None
-Nintendo | [Satellaview](#Satellaview)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SATELLAVIEW.png" width="60"> | `SATELLAVIEW` | snes9x_libretro | <details><summary>ext. list</summary> `sfc`</details> | <details><summary>Bios list</summary> BS-X.bin</details>
-Nintendo | [Super Nintendo](#Super-Nintendo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SFC.png" width="60"> | `SFC` | snes9x_libretro, snes9x2002_libretro, snes9x2005_libretro, mednafen_supafaust_libretro, chimerasnes_libretro | <details><summary>ext. list</summary> `sfc,smc,fig,mgd,swc`</details> | None
-Nintendo | [Super Nintendo MSU-1](#Super-Nintendo-MSU-1)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SFCMSU.png" width="60"> | `SFCMSU` | snes9x_libretro | <details><summary>ext. list</summary> `sfc`</details> | None
-Panasonic | [3DO](#3DO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PANASONIC.png" width="60"> | `PANASONIC` | opera_libretro | <details><summary>ext. list</summary> `bin,cue,iso,wav,chd`</details> | <details><summary>Bios info</summary> panafz1.bin<br>panafz10.bin<br>panafz10-norsa.bin<br>panafz10e-anvil.bin<br>panafz10e-anvil-norsa.bin<br>panafz1j.bin<br>panafz1j-norsa.bin<br>goldstar.bin<br>sanyotry.bin<br>3do_arcade_saot.bin<br><a href="https://docs.libretro.com/library/4do/#bios">More details here</a></details>
-SEGA | [Dreamcast](#Dreamcast)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DC.png" width="60"> | `DC` | flycast_libretro, flycast standalone | <details><summary>ext. list</summary> `cdi,chd,gdi,bin,elf,img,nrg, raw,xpm,m3u,chd`</details> | None
-SEGA | [Master System](#Master-System)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MS.png" width="60"> | `MS` | picodrive_libretro | <details><summary>ext. list</summary> `sms,bin`</details> | <details><summary>Bios list</summary> bios_E.sms (optional)<br>bios_U.sms (optional)<br>bios_J.sms (optional)</details>
-SEGA | [Mega Drive-MSU](#Mega-Drive-MSU)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MDMSU.png" width="60"> | `MDMSU` | genesis_plus_gx_libretro | <details><summary>ext. list</summary> `gen,md,smd,bin,sg`</details> | None
-SEGA | [Mega-CD)](#Mega-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SEGACD.png" width="60"> | `SEGACD` | picodrive_libretro | <details><summary>ext. list</summary> `bin,ccd,chd,cue,img,iso,sub,wav`</details> | <details><summary>Bios list</summary> bios_CD_U.bin<br>bios_CD_E.bin<br>bios_CD_J.bin</details>
-SEGA | [Mega Drive](#Mega-Drive)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MD.png" width="60"> | `MD` | genesis_plus_gx_libretro, genesis_plus_gx_wide_libretro | <details><summary>ext. list</summary> `gen,md,smd,bin,sg`</details> | <details><summary>Bios list</summary> bios_MD.bin (optional)</details>
-SEGA | [Mega Drive 32X](#Mega-Drive-32X)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SEGA32X.png" width="60"> | `SEGA32X` | picodrive_libretro | <details><summary>ext. list</summary> `32x,smd,md,bin,ccd,cue,img,iso, sub,wav`</details> | None
-SEGA | [Saturn](#Saturn)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SATURN.png" width="60"> | `SATURN` | yabasanshiro_libretro, yabasanshiro standalone  | <details><summary>ext. list</summary> `chd,cue,bin,mdf,iso,m3u`</details> | None
-SEGA | [SG-1000](#SG-1000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SG1000.png" width="60"> | `SG1000` | genesis_plus_gx_libretro | <details><summary>ext. list</summary> `sg,bin`</details> | None
-SNK | [Neo-Geo](#SNK - Neo Geo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOGEO.png" width="60"> | `NEOGEO` | fbneo_libretro, fbalpha2012_neogeo_libretro, geolith_libretro | <details><summary>ext. list</summary> `chd`</details> | <details><summary>Bios list</summary> neogeo.zip</details>
-SNK | [Neo-Geo-CD](#Neo-Geo-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOCD.png" width="60"> | `NEOCD` | neocd_libretro | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso`</details> | <details><summary>Bios list</summary> (000-lo.lo or ng-lo.rom)<br>and (neocd_f.rom or neocd.bin or uni-bioscd.rom)<br>placed in a folder named neocd within the bios folder</details>
-Sony | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PS.png" width="60"> | `PS` | pcsx_rearmed_libretro, duckstation_libretro, swanstation_libretro | <details><summary>ext. list</summary> `iso,bin,ccd,cue,pbp,cbn,img,mdf,m3u,toc,znx,chd`</details> | <details><summary>Bios list</summary> PSXONPSP660.bin<br>scph101.bin<br>scph7001.bin<br>scph5501.bin<br>scph1001.bin</details>
+| Manufacturer | Platform                                                                                                                                                                     | Rom Folder<br>(Case Sensitive) | Emulators                                                                                                      | extensions                                                                                        | bios                                                                                                                                                                                                                                                                                                                              |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atari        | [2600](#Atari-2600)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI2600.png" width="60">                                   | `ATARI2600`                    | stella_libretro ⭐                                                                                              | <details><summary>ext. list</summary> `a26,bin,rom`</details>                                     | None                                                                                                                                                                                                                                                                                                                              |
+| Atari        | [5200](#Atari-5200)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI5200.png" width="60">                                   | `ATARI5200`                    | a5200_libretro ⭐                                                                                               | <details><summary>ext. list</summary> `a52,bin,rom`</details>                                     | <details><summary>Bios list</summary> 5200.rom<br>ATARIBAS.ROM</details>                                                                                                                                                                                                                                                          |
+| Atari        | [7800](#Atari-7800)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI7800.png" width="60">                                   | `ATARI7800`                    | prosystem_libretro ⭐                                                                                           | <details><summary>ext. list</summary> `a78,bin,rom`</details>                                     | <details><summary>Bios list</summary> 7800 BIOS (U).rom</details>                                                                                                                                                                                                                                                                 |
+| Coleco       | [Colecovision](#Colecovision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/COLECO.png" width="60">                            | `COLECO`                       | bluemsx_libretro ⭐                                                                                             | <details><summary>ext. list</summary> `col,rom,bin`</details>                                     | <details><summary>Bios list</summary> coleco.rom</details>                                                                                                                                                                                                                                                                        |
+| Coleco       | [Colecovision](#Colecovision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/COLSGM.png" width="60">                            | `COLSGM`                       | gearcoleco_libretro ⭐                                                                                          | <details><summary>ext. list</summary> `col,rom,bin`</details>                                     | None                                                                                                                                                                                                                                                                                                                              |
+| DIY          | [Uzebox](#Uzebox)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/UZEBOX.png" width="60">                                        | `UZEBOX`                       | uzem_libretro ⭐                                                                                                | <details><summary>ext. list</summary> `uze`</details>                                             | None                                                                                                                                                                                                                                                                                                                              |
+| Fairchild    | [Channel F](#Channel-F)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CHANNELF.png" width="60">                                | `CHANNELF`                     | freechaf_libretro ⭐                                                                                            | <details><summary>ext. list</summary> `bin`</details>                                             | <details><summary>Bios list</summary> sl31253.bin<br>sl31254.bin<br>sl90025.bin</details>                                                                                                                                                                                                                                         |
+| GCE          | [Vectrex](#Vectrex)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VECTREX.png" width="60">                                     | `VECTREX`                      | vecx_libretro ⭐                                                                                                | <details><summary>ext. list</summary> `vec,bin,gam`</details>                                     | None                                                                                                                                                                                                                                                                                                                              |
+| Magnavox     | [Videopac G7000](#Videopac-G7000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOPAC.png" width="60">                      | `VIDEOPAC`                     | o2em_libretro ⭐                                                                                                | <details><summary>ext. list</summary> `bin`</details>                                             | <details><summary>Bios list</summary> o2rom.bin<br>g7400.bin (maybe, c52.bin and jopac.bin)</details>                                                                                                                                                                                                                             |
+| Mattel       | [Intellivision](#Intellivision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/INTELLIVISION.png" width="60">                   | `INTELLIVISION`                | freeintv_libretro ⭐                                                                                            | <details><summary>ext. list</summary> `bin,int,rom`</details>                                     | <details><summary>Bios list</summary> exec.bin<br>grom.bin</details>                                                                                                                                                                                                                                                              |
+| NEC          | [PC Engine](#PC-Engine)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PCE.png" width="60">                                     | `PCE`                          | mednafen_pce_fast_libretro ⭐                                                                                   | <details><summary>ext. list</summary> `pce,sgx`</details>                                         | None                                                                                                                                                                                                                                                                                                                              |
+| NEC          | [PC Engine CD-Rom](#PC-Engine-CD-Rom)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PCECD.png" width="60">                     | `PCECD`                        | mednafen_pce_fast_libretro ⭐                                                                                   | <details><summary>ext. list</summary> `pce,cue,ccd,chd,iso,sgx`</details>                         | <details><summary>Bios list</summary> syscard3.pce</details>                                                                                                                                                                                                                                                                      |
+| NEC          | [PC Engine SuperGrafx](#PC-Engine-SuperGrafx)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SFX.png" width="60">               | `SFX`                          | mednafen_supergrafx_libretro ⭐                                                                                 | <details><summary>ext. list</summary> `pce,cue,ccd,sgx`</details>                                 | <details><summary>Bios list</summary> syscard3.pce</details>                                                                                                                                                                                                                                                                      |
+| NEC          | [PC-FX](#PC-FX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PCFX.png" width="60">                                            | `PCFX`                         | mednafen_pcfx_libretro ⭐                                                                                       | <details><summary>ext. list</summary> `bin,chd,ccd,img,sub,cue`</details>                         | <details><summary>Bios list</summary> pcfx.rom</details>                                                                                                                                                                                                                                                                          |
+| Nintendo     | [Family Computer Disk System](#Family-Computer-Disk-System)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FDS.png" width="60"> | `FDS`                          | fceumm_libretro ⭐                                                                                              | <details><summary>ext. list</summary> `fds,nes,bin`</details>                                     | <details><summary>Bios list</summary> disksys.rom</details>                                                                                                                                                                                                                                                                       |
+| Nintendo     | [NES](#NES)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FC.png" width="60">                                                  | `FC`                           | fceumm_libretro ⭐, nestopia_libretro, quicknes_libretro, mesen_libretro                                        | <details><summary>ext. list</summary> `nes,fds,fig,bin,unf`</details>                             | None                                                                                                                                                                                                                                                                                                                              |
+| Nintendo     | [Nintendo 64](#Nintendo-64)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/N64.png" width="60">                                 | `N64`                          | parallel_n64_libretro ⭐, mupen64plus_libretro, mupen64plus standalone                                          | <details><summary>ext. list</summary> `n64,v64,z64`</details>                                     | None                                                                                                                                                                                                                                                                                                                              |
+| Nintendo     | [Nintendo 64DD](#Nintendo-64DD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/N64DD.png" width="60">                           | `N64DD`                        | mupen64plus standalone ⭐                                                                                       | <details><summary>ext. list</summary> `ndd`</details>                                             | None                                                                                                                                                                                                                                                                                                                              |
+| Nintendo     | [Satellaview](#Satellaview)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SATELLAVIEW.png" width="60">                         | `SATELLAVIEW`                  | snes9x_libretro ⭐                                                                                              | <details><summary>ext. list</summary> `sfc`</details>                                             | <details><summary>Bios list</summary> BS-X.bin</details>                                                                                                                                                                                                                                                                          |
+| Nintendo     | [Super Nintendo](#Super-Nintendo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SFC.png" width="60">                           | `SFC`                          | snes9x_libretro ⭐, snes9x2002_libretro, snes9x2005_libretro, mednafen_supafaust_libretro, chimerasnes_libretro | <details><summary>ext. list</summary> `sfc,smc,fig,mgd,swc`</details>                             | None                                                                                                                                                                                                                                                                                                                              |
+| Nintendo     | [Super Nintendo MSU-1](#Super-Nintendo-MSU-1)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SFCMSU.png" width="60">            | `SFCMSU`                       | snes9x_libretro ⭐                                                                                              | <details><summary>ext. list</summary> `sfc`</details>                                             | None                                                                                                                                                                                                                                                                                                                              |
+| Panasonic    | [3DO](#3DO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PANASONIC.png" width="60">                                           | `PANASONIC`                    | opera_libretro ⭐                                                                                               | <details><summary>ext. list</summary> `bin,cue,iso,wav,chd`</details>                             | <details><summary>Bios info</summary> panafz1.bin<br>panafz10.bin<br>panafz10-norsa.bin<br>panafz10e-anvil.bin<br>panafz10e-anvil-norsa.bin<br>panafz1j.bin<br>panafz1j-norsa.bin<br>goldstar.bin<br>sanyotry.bin<br>3do_arcade_saot.bin<br><a href="https://docs.libretro.com/library/4do/#bios">More details here</a></details> |
+| SEGA         | [Dreamcast](#Dreamcast)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DC.png" width="60">                                      | `DC`                           | flycast_libretro ⭐, flycast standalone                                                                         | <details><summary>ext. list</summary> `cdi,chd,gdi,bin,elf,img,nrg, raw,xpm,m3u,chd`</details>    | None                                                                                                                                                                                                                                                                                                                              |
+| SEGA         | [Master System](#Master-System)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MS.png" width="60">                              | `MS`                           | picodrive_libretro ⭐                                                                                           | <details><summary>ext. list</summary> `sms,bin`</details>                                         | <details><summary>Bios list</summary> bios_E.sms (optional)<br>bios_U.sms (optional)<br>bios_J.sms (optional)</details>                                                                                                                                                                                                           |
+| SEGA         | [Mega Drive-MSU](#Mega-Drive-MSU)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MDMSU.png" width="60">                         | `MDMSU`                        | genesis_plus_gx_libretro ⭐                                                                                     | <details><summary>ext. list</summary> `gen,md,smd,bin,sg`</details>                               | None                                                                                                                                                                                                                                                                                                                              |
+| SEGA         | [Mega-CD)](#Mega-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SEGACD.png" width="60">                                     | `SEGACD`                       | picodrive_libretro ⭐                                                                                           | <details><summary>ext. list</summary> `bin,ccd,chd,cue,img,iso,sub,wav`</details>                 | <details><summary>Bios list</summary> bios_CD_U.bin<br>bios_CD_E.bin<br>bios_CD_J.bin</details>                                                                                                                                                                                                                                   |
+| SEGA         | [Mega Drive](#Mega-Drive)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MD.png" width="60">                                    | `MD`                           | picodrive_libretro ⭐, genesis_plus_gx_libretro, genesis_plus_gx_wide_libretro                                  | <details><summary>ext. list</summary> `gen,md,smd,bin,sg`</details>                               | <details><summary>Bios list</summary> bios_MD.bin (optional)</details>                                                                                                                                                                                                                                                            |
+| SEGA         | [Mega Drive 32X](#Mega-Drive-32X)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SEGA32X.png" width="60">                       | `SEGA32X`                      | picodrive_libretro ⭐                                                                                           | <details><summary>ext. list</summary> `32x,smd,md,bin,ccd,cue,img,iso, sub,wav`</details>         | None                                                                                                                                                                                                                                                                                                                              |
+| SEGA         | [Saturn](#Saturn)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SATURN.png" width="60">                                        | `SATURN`                       | yabasanshiro_libretro ⭐, yabasanshiro standalone                                                               | <details><summary>ext. list</summary> `chd,cue,bin,mdf,iso,m3u`</details>                         | None                                                                                                                                                                                                                                                                                                                              |
+| SEGA         | [SG-1000](#SG-1000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SG1000.png" width="60">                                      | `SG1000`                       | genesis_plus_gx_libretro ⭐                                                                                     | <details><summary>ext. list</summary> `sg,bin`</details>                                          | None                                                                                                                                                                                                                                                                                                                              |
+| SNK          | [Neo-Geo](#SNK - Neo Geo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOGEO.png" width="60">                                | `NEOGEO`                       | fbneo_libretro ⭐, fbalpha2012_neogeo_libretro, geolith_libretro                                                | <details><summary>ext. list</summary> `chd`</details>                                             | <details><summary>Bios list</summary> neogeo.zip</details>                                                                                                                                                                                                                                                                        |
+| SNK          | [Neo-Geo-CD](#Neo-Geo-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NEOCD.png" width="60">                                 | `NEOCD`                        | neocd_libretro ⭐                                                                                               | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso`</details>                             | <details><summary>Bios list</summary> (000-lo.lo or ng-lo.rom)<br>and (neocd_f.rom or neocd.bin or uni-bioscd.rom)<br>placed in a folder named neocd within the bios folder</details>                                                                                                                                             |
+| Sony         | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PS.png" width="60">                                  | `PS`                           | pcsx_rearmed_libretro ⭐, duckstation_libretro, swanstation_libretro                                            | <details><summary>ext. list</summary> `iso,bin,ccd,cue,pbp,cbn,img,mdf,m3u,toc,znx,chd`</details> | <details><summary>Bios list</summary> PSXONPSP660.bin<br>scph101.bin<br>scph7001.bin<br>scph5501.bin<br>scph1001.bin (Optional for PCSX-ReARMed, required for other cores)</details>                                                                                                                                              |
 
 
 
@@ -80,10 +80,10 @@ Sony | [Playstation](#Playstation)<br><img src="https://raw.githubusercontent.co
 
 ![ADD-ONS-PERIPHERALS](https://user-images.githubusercontent.com/98862735/188319678-b0e38782-ecff-4ac0-b9e8-3ed025c59d1d.png)
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Nintendo | [Super Game Boy](#Super-Game-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SGB.png" width="60"> | `SGB` | mgba_libretro | <details><summary>ext. list</summary> ``</details> | <details><summary>Bios infos</summary> `sgb_bios.bin`</details>
-Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUFAMI.png" width="60"> | `SUFAMI` | snes9x_libretro | <details><summary>ext. list</summary> `sfc, st, smc`</details> | <details><summary>Bios infos</summary> `STBIOS.bin`</details>
+| Manufacturer | Platform                                                                                                                                           | Rom Folder<br>(Case Sensitive) | Emulators         | extensions                                                     | bios                                                            |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ----------------- | -------------------------------------------------------------- | --------------------------------------------------------------- |
+| Nintendo     | [Super Game Boy](#Super-Game-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SGB.png" width="60"> | `SGB`                          | mgba_libretro ⭐   | <details><summary>ext. list</summary> ``</details>             | <details><summary>Bios infos</summary> `sgb_bios.bin`</details> |
+| Bandai       | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUFAMI.png" width="60">  | `SUFAMI`                       | snes9x_libretro ⭐ | <details><summary>ext. list</summary> `sfc, st, smc`</details> | <details><summary>Bios infos</summary> `STBIOS.bin`</details>   |
 
 
 
@@ -95,26 +95,26 @@ Bandai | [Sufami Turbo](#Sufami-Turbo)<br><img src="https://raw.githubuserconten
 
 ![Handhelds](https://user-images.githubusercontent.com/98862735/177056405-7ccd6fb5-0a49-4ec8-b8da-5dcb280c17f4.png)
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Atari | [Lynx](#Lynx)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LYNX.png" width="60"> | `LYNX` | handy_libretro | <details><summary>ext. list</summary> `bin,lnx`</details> | <details><summary>Bios list</summary> lynxboot.img</details>
-Bandai | [WonderSwan](#WonderSwan)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/WS.png" width="60"> | `WS` | mednafen_wswan_libretro | <details><summary>ext. list</summary> `ws,wsc,bin`</details> | None
-Bandai | [WonderSwan Color](#WonderSwan-Color)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/WSC.png" width="60"> | `WSC` | mednafen_wswan_libretro | <details><summary>ext. list</summary> `ws,wsc,bin`</details> | None
-Creatronic | [Mega-Duck](#Mega-Duck)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MEGADUCK.png" width="60"> | `MEGADUCK` | sameduck_libretro | <details><summary>ext. list</summary> `bin`</details> | None
-DIY | [Arduboy](#Arduboy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ARDUBOY.png" width="60"> | `ARDUBOY` | arduous_libretro | <details><summary>ext. list</summary> `hex`</details> | None
-Nintendo | [Game & Watch](#Game---Watch)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GW.png" width="60"> | `GW` | gw_libretro | <details><summary>ext. list</summary> `mgw`</details> | None
-Nintendo | [Game Boy](#Game-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GB.png" width="60"> | `GB` | gambatte_libretro, mgba_libretro, gearboy_libretro, tgbdual_libretro | <details><summary>ext. list</summary> `gb,bin`</details> | <details><summary>Bios list</summary> gb_bios.bin (optional)</details>
-Nintendo | [Game Boy Advance](#Game-Boy-Advance)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GBA.png" width="60"> | `GBA` | mgba_libretro, gpsp_libretro, vbam_libretro, vba_next_libretro | <details><summary>ext. list</summary> `gba,bin`</details> | <details><summary>Bios info</summary> gba_bios.bin (required for lr-gpsp, optional for other cores)<br>gb_bios.bin (optional)<br>gbc_bios.bin (optional)<br>sgb_bios.bin (optional)</details>
-Nintendo | [Game Boy Color](#Game-Boy-Color)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GBC.png" width="60"> | `GBC` | gambatte_libretro, mgba_libretro, gearboy_libretro, tgbdual_libretro | <details><summary>ext. list</summary> `gb,gbc,bin`</details> | <details><summary>Bios list</summary> gb_bios.bin (optional)</details>
-Nintendo | [DS](#Nintendo-DS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NDS.png" width="60"> | `NDS` | Drastic standalone | <details><summary>ext. list</summary> `nds,bin`</details> | None
-Nintendo | [Pokémon mini](#Pokémon-mini)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/POKEMINI.png" width="60"> | `POKEMINI` | pokemini_libretro | <details><summary>ext. list</summary> `min`</details> | <details><summary>Bios list</summary> bios.min</details>
-Nintendo | [Virtual Boy](#Virtual-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VB.png" width="60"> | `VB` | mednafen_vb_libretro | <details><summary>ext. list</summary> `vb,vboy,bin`</details> | None
-SEGA | [Game Gear](#Game-Gear)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GG.png" width="60"> | `GG` | genesis_plus_gx_libretro | <details><summary>ext. list</summary> `gg,sms,bin`</details> | <details><summary>Bios list</summary> bios.gg (optional)</details>
-SNK | [Neo-Geo Pocket](#Neo-Geo-Pocket)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NGP.png" width="60"> | `NGP` | mednafen_ngp_libretro | <details><summary>ext. list</summary> `ngp,ngc,bin`</details> | None
-SNK | [Neo-Geo Pocket Color](#Neo-Geo-Pocket-Color)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NGC.png" width="60"> | `NGC` | mednafen_ngp_libretro | <details><summary>ext. list</summary> `ngp,ngc,bin`</details> | None
-Sony | [Playstation minis](#Playstation-minis)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSPMINIS.png" width="60"> | `PSPMINIS` | PPSSPP | <details><summary>ext. list</summary> `iso,pbp,cso`</details> | None
-Sony | [PSP](#PSP)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSP.png" width="60"> | `PSP` | PPSSPP standalone | <details><summary>ext. list</summary> `img,pbp,bin,iso,cue,cso`</details> | None
-Watara | [Watara Supervision](#Watara-Supervision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUPERVISION.png" width="60"> | `SUPERVISION` | potator_libretro | <details><summary>ext. list</summary> `sv,bin`</details> | None
+| Manufacturer | Platform                                                                                                                                                           | Rom Folder<br>(Case Sensitive) | Emulators                                                              | extensions                                                                | bios                                                                                                                                                                                          |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Atari        | [Lynx](#Lynx)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LYNX.png" width="60">                                    | `LYNX`                         | handy_libretro ⭐                                                       | <details><summary>ext. list</summary> `bin,lnx`</details>                 | <details><summary>Bios list</summary> lynxboot.img</details>                                                                                                                                  |
+| Bandai       | [WonderSwan](#WonderSwan)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/WS.png" width="60">                          | `WS`                           | mednafen_wswan_libretro ⭐                                              | <details><summary>ext. list</summary> `ws,wsc,bin`</details>              | None                                                                                                                                                                                          |
+| Bandai       | [WonderSwan Color](#WonderSwan-Color)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/WSC.png" width="60">             | `WSC`                          | mednafen_wswan_libretro ⭐                                              | <details><summary>ext. list</summary> `ws,wsc,bin`</details>              | None                                                                                                                                                                                          |
+| Creatronic   | [Mega-Duck](#Mega-Duck)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MEGADUCK.png" width="60">                      | `MEGADUCK`                     | sameduck_libretro ⭐                                                    | <details><summary>ext. list</summary> `bin`</details>                     | None                                                                                                                                                                                          |
+| DIY          | [Arduboy](#Arduboy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ARDUBOY.png" width="60">                           | `ARDUBOY`                      | arduous_libretro ⭐                                                     | <details><summary>ext. list</summary> `hex`</details>                     | None                                                                                                                                                                                          |
+| Nintendo     | [Game & Watch](#Game---Watch)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GW.png" width="60">                      | `GW`                           | gw_libretro ⭐                                                          | <details><summary>ext. list</summary> `mgw`</details>                     | None                                                                                                                                                                                          |
+| Nintendo     | [Game Boy](#Game-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GB.png" width="60">                              | `GB`                           | gambatte_libretro ⭐, mgba_libretro, gearboy_libretro, tgbdual_libretro | <details><summary>ext. list</summary> `gb,bin`</details>                  | <details><summary>Bios list</summary> gb_bios.bin (optional)</details>                                                                                                                        |
+| Nintendo     | [Game Boy Advance](#Game-Boy-Advance)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GBA.png" width="60">             | `GBA`                          | mgba_libretro ⭐, gpsp_libretro, vbam_libretro, vba_next_libretro       | <details><summary>ext. list</summary> `gba,bin`</details>                 | <details><summary>Bios info</summary> gba_bios.bin (required for lr-gpsp, optional for other cores)<br>gb_bios.bin (optional)<br>gbc_bios.bin (optional)<br>sgb_bios.bin (optional)</details> |
+| Nintendo     | [Game Boy Color](#Game-Boy-Color)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GBC.png" width="60">                 | `GBC`                          | gambatte_libretro ⭐, mgba_libretro, gearboy_libretro, tgbdual_libretro | <details><summary>ext. list</summary> `gb,gbc,bin`</details>              | <details><summary>Bios list</summary> gb_bios.bin (optional)</details>                                                                                                                        |
+| Nintendo     | [DS](#Nintendo-DS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NDS.png" width="60">                                | `NDS`                          | Drastic standalone ⭐                                                   | <details><summary>ext. list</summary> `nds,bin`</details>                 | None                                                                                                                                                                                          |
+| Nintendo     | [Pokémon mini](#Pokémon-mini)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/POKEMINI.png" width="60">                | `POKEMINI`                     | pokemini_libretro ⭐                                                    | <details><summary>ext. list</summary> `min`</details>                     | <details><summary>Bios list</summary> bios.min</details>                                                                                                                                      |
+| Nintendo     | [Virtual Boy](#Virtual-Boy)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VB.png" width="60">                        | `VB`                           | mednafen_vb_libretro ⭐                                                 | <details><summary>ext. list</summary> `vb,vboy,bin`</details>             | None                                                                                                                                                                                          |
+| SEGA         | [Game Gear](#Game-Gear)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/GG.png" width="60">                            | `GG`                           | genesis_plus_gx_libretro ⭐                                             | <details><summary>ext. list</summary> `gg,sms,bin`</details>              | <details><summary>Bios list</summary> bios.gg (optional)</details>                                                                                                                            |
+| SNK          | [Neo-Geo Pocket](#Neo-Geo-Pocket)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NGP.png" width="60">                 | `NGP`                          | mednafen_ngp_libretro ⭐                                                | <details><summary>ext. list</summary> `ngp,ngc,bin`</details>             | None                                                                                                                                                                                          |
+| SNK          | [Neo-Geo Pocket Color](#Neo-Geo-Pocket-Color)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NGC.png" width="60">     | `NGC`                          | mednafen_ngp_libretro ⭐                                                | <details><summary>ext. list</summary> `ngp,ngc,bin`</details>             | None                                                                                                                                                                                          |
+| Sony         | [Playstation minis](#Playstation-minis)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSPMINIS.png" width="60">      | `PSPMINIS`                     | PPSSPP standalone ⭐                                                    | <details><summary>ext. list</summary> `iso,pbp,cso`</details>             | None                                                                                                                                                                                          |
+| Sony         | [PSP](#PSP)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PSP.png" width="60">                                       | `PSP`                          | PPSSPP standalone ⭐                                                    | <details><summary>ext. list</summary> `img,pbp,bin,iso,cue,cso`</details> | None                                                                                                                                                                                          |
+| Watara       | [Watara Supervision](#Watara-Supervision)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SUPERVISION.png" width="60"> | `SUPERVISION`                  | potator_libretro ⭐                                                     | <details><summary>ext. list</summary> `sv,bin`</details>                  | None                                                                                                                                                                                          |
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
@@ -122,20 +122,20 @@ Watara | [Watara Supervision](#Watara-Supervision)<br><img src="https://raw.gith
 
 ![Arcade](https://user-images.githubusercontent.com/98862735/177056379-3680d239-5ee7-4db7-b15d-ea484dcbf93e.png)
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Arcade | [Atomiswave](#Atomiswave)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATOMISWAVE.png" width="60"> | `ATOMISWAVE` | flycast_libretro | <details><summary>ext. list</summary> `chd`</details> | None
-Sega | [Out Run](#Out-Run)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CANNONBALL.png" width="60"> | `CANNONBALL` | cannonball_libretro | <details><summary>ext. list</summary> `game,88`</details> | None
-Capcom | [Play System](#Play-System)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS1.png" width="60"> | `CPS1` | fbneo_libretro | <details><summary>ext. list</summary> `chd`</details> | None
-Capcom | [Play System 2](#Play-System-2)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS2.png" width="60"> | `CPS2` | fbneo_libretro | <details><summary>ext. list</summary> `chd`</details> | None
-Capcom | [Play System 3](#Play-System-3)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS3.png" width="60"> | `CPS3` | fbneo_libretro | <details><summary>ext. list</summary> `ccd,chd,img,sub`</details> | None
-SNK | [Neo-Geo MVS](#Neo-Geo-MVS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FBNEO.png" width="60"> | `FBNEO` | fbneo_libretro, fbalpha_libretro | <details><summary>ext. list</summary> `chd`</details> | None
-SEGA | [Naomi](#Naomi)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NAOMI.png" width="60"> | `NAOMI` | flycast_libretro, Flycast Standalone | <details><summary>ext. list</summary> `chd,bin,gdi,raw`</details> | None
-IGS | [IGS](#IGS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PGM.png" width="60"> | `PGM` | fbneo_libretro | <details><summary>ext. list</summary> `chd`</details> | None
-Arcade | [MAME](#MAME)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME.png" width="60"> | `MAME` | mame_libretro, mame219_libretro, mame2000_libretro, mame2015_libretro, mame2016_libretro | <details><summary>ext. list</summary> ``</details> | None
-Arcade | [ARC. MAME](#ARC.-MAME)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2003PLUS.png" width="60"> | `MAME2003PLUS` | mame2003_plus_libretro | <details><summary>ext. list</summary> `.zip`</details> | <details><summary>Bios list</summary> pgm.zip (for PGM games only like Knights of Valour and DoDonPachi)</details>
-Arcade | [MAME2010](#MAME2010)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2010.png" width="60"> | `MAME2010` | mame2010_libretro | <details><summary>ext. list</summary> ``</details> | None
-Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60"> | `DAPHNE` | km_daphne_xtreme_libretro | <details><summary>ext. list</summary> `daphne,m2v,ogg`</details> | None
+| Manufacturer | Platform                                                                                                                                          | Rom Folder<br>(Case Sensitive) | Emulators                                                                                  | extensions                                                        | bios                                                                                                               |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Sammy        | [Atomiswave](#Atomiswave)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATOMISWAVE.png" width="60"> | `ATOMISWAVE`                   | flycast_libretro ⭐, Flycast standalone                                                     | <details><summary>ext. list</summary> `chd`</details>             | None                                                                                                               |
+| Sega         | [Out Run](#Out-Run)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CANNONBALL.png" width="60">       | `CANNONBALL`                   | cannonball_libretro ⭐                                                                      | <details><summary>ext. list</summary> `game,88`</details>         | None                                                                                                               |
+| Capcom       | [Play System](#Play-System)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS1.png" width="60">     | `CPS1`                         | fbalpha2012_libretro ⭐, fbneo_libretro                                                     | <details><summary>ext. list</summary> `chd`</details>             | None                                                                                                               |
+| Capcom       | [Play System 2](#Play-System-2)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS2.png" width="60"> | `CPS2`                         | fbalpha2012_libretro ⭐, fbneo_libretro                                                     | <details><summary>ext. list</summary> `chd`</details>             | None                                                                                                               |
+| Capcom       | [Play System 3](#Play-System-3)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPS3.png" width="60"> | `CPS3`                         | fbalpha2012_libretro ⭐, fbneo_libretro                                                     | <details><summary>ext. list</summary> `ccd,chd,img,sub`</details> | None                                                                                                               |
+| SNK          | [Neo-Geo MVS](#Neo-Geo-MVS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FBNEO.png" width="60">    | `FBNEO`                        | fbneo_libretro ⭐, fbalpha_libretro                                                         | <details><summary>ext. list</summary> `chd`</details>             | None                                                                                                               |
+| SEGA         | [Naomi](#Naomi)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/NAOMI.png" width="60">                | `NAOMI`                        | flycast_libretro ⭐, Flycast Standalone                                                     | <details><summary>ext. list</summary> `chd,bin,gdi,raw`</details> | None                                                                                                               |
+| IGS          | [IGS](#IGS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PGM.png" width="60">                      | `PGM`                          | fbneo_libretro ⭐                                                                           | <details><summary>ext. list</summary> `chd`</details>             | None                                                                                                               |
+| Arcade       | [MAME](#MAME)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME.png" width="60">                   | `MAME`                         | mame_libretro ⭐, mame219_libretro, mame2000_libretro, mame2015_libretro, mame2016_libretro | <details><summary>ext. list</summary> ``</details>                | None                                                                                                               |
+| Arcade       | [ARC. MAME](#ARC.-MAME)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2003PLUS.png" width="60"> | `MAME2003PLUS`                 | mame2003_plus_libretro ⭐                                                                   | <details><summary>ext. list</summary> `.zip`</details>            | <details><summary>Bios list</summary> pgm.zip (for PGM games only like Knights of Valour and DoDonPachi)</details> |
+| Arcade       | [MAME2010](#MAME2010)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MAME2010.png" width="60">       | `MAME2010`                     | mame2010_libretro ⭐                                                                        | <details><summary>ext. list</summary> ``</details>                | None                                                                                                               |
+| Arcade       | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DAPHNE.png" width="60">             | `DAPHNE`                       | km_daphne_xtreme_libretro ⭐                                                                | <details><summary>ext. list</summary> `daphne,m2v,ogg`</details>  | None                                                                                                               |
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
@@ -146,32 +146,32 @@ Arcade | [Daphne](#Daphne)<br><img src="https://raw.githubusercontent.com/cizia6
 ![banner computers](https://github.com/user-attachments/assets/d40e4fb9-afe8-415f-8927-275262cc01ef)
 
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Amstrad | [Amiga](#CPC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60"> | `CPC` | cap32_libretro | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details> | None
-Apple | [Mac OS](#Mac-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VMAC.png" width="60"> | `VMAC` | minivmac_libretro | <details><summary>ext. list</summary> `img,rom`</details> | None
-Atari | [8bit](#Atari-8bit)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI800.png" width="60"> | `ATARI800` | atari800_libretro | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin, car,cas,com,dcm,rom,xex,xfd, xfd.gz,zip`</details> | <details><summary>Bios list</summary> ATARIOSA.ROM<br>ATARIOSB.ROM<br>ATARIBAS.ROM</details>
-Atari | [ST](#Atari-ST)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARIST.png" width="60"> | `ATARIST` | hatari_libretro | <details><summary>ext. list</summary> `st,stx,ipf,ctr,img,raw,rom, msa,dim`</details> | <details><summary>Bios list</summary> tos.img</details>
-Commodore | [Amiga](#Amiga)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" width="60"> | `AMIGA` | puae2021_libretro | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
-Commodore | [Amiga CD](#Amiga-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGACD.png" width="60"> | `AMIGACD` | puae_libretro | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso,wav`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
-Commodore | [Amiga CDTV](#Amiga-CDTV)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGACDTV.png" width="60"> | `AMIGACDTV` | puae_libretro | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso,wav`</details> | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details>
-Commodore | [Commodore 64](#Commodore-64)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/C64.png" width="60"> | `C64` | vice_x64_libretro | <details><summary>ext. list</summary> `arc,ark,bin,c64,crt,d64,d71,d81, dmp,g64,lnx,nbz,nib,p00,prg, reu,sda,sfx,t64,tap,z64`</details> | None
-Commodore | [PET](#PET)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPET.png" width="60"> | `CPET` | vice_xpet_libretro | <details><summary>ext. list</summary> `a0,b0,crt,d64,d81,prg,tap,t64`</details> | None
-Commodore | [Plus/4](#Plus-4)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPLUS4.png" width="60"> | `CPLUS4` | vice_xplus4_libretro | <details><summary>ext. list</summary> `crt,d64,g64,lnx,prg,tap,z64`</details> | None
-Commodore | [Vic-20](#Vic-20)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIC20.png" width="60"> | `VIC20` | vice_xvic_libretro | <details><summary>ext. list</summary> `crt,d64,prg,t64,tap,d81`</details> | None
-Intelligent Software | [Enterprise 128](#Enterprise-128)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ENTERPRISE.png" width="60"> | `ENTERPRISE` | ep128emu_core_libretro | <details><summary>ext. list</summary> `img,dsk,tap,dtf,cas,wav,tvcwav, cdt,tzx,bas,com,trn,128,.`</details> | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Enterprise BIOS</a></details>
-Microsoft | [MSX](#MSX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX.png" width="60"> | `MSX` | bluemsx_libretro | <details><summary>ext. list</summary> `mx1,rom,dsk,col,cas`</details> | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>
-Microsoft | [MSX2](#MSX2)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX2.png" width="60"> | `MSX2` | bluemsx_libretro | <details><summary>ext. list</summary> `mx2,rom,cas,dsk`</details> | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>
-Microsoft | [Dos](#PC-Dos)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOS.png" width="60"> | `DOS` | dosbox_pure_libretro | <details><summary>ext. list</summary> `pc(exe|com|iso|bin|mdf|ima| img|gog|dsk|z5|z8|bas|dat), dos(exe|com|iso|bin|mdf|ima| img|gog|dsk|z5|z8|bas|dat), wad,game,zip`</details> | None
-NEC | [PC-8801](#NEC-PC-8801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC88.png" width="60"> | `PC88` | quasi88_libretro | <details><summary>ext. list</summary> `d88,88d,m3u`</details> | None
-NEC | [PC-9801](#NEC-PC-9801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC98.png" width="60"> | `PC98` | nekop2_libretro | <details><summary>ext. list</summary> `d98,98d,fdi,fdd,2hd,tfd,d88, 88d,hdm,xdf,dup,cmd,hdi, thd,nhd,hdd,hdn`</details> | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/neko_project_ii_kai/#bios">PC98 BIOS</a><br>IMPORTANT: Contrary to the link, the Bios files must be placed in BIOS/np2 NOT in BIOS/np2kai</details>
-Palm | [Palm OS](#Palm-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PALMOS.png" width="60"> | `PALMOS` | mu_libretro | <details><summary>ext. list</summary> `prc,pdb,pqa,img`</details> | None
-Sharp | [X1](#Sharp-X1)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X1.png" width="60"> | `X1` | x1_libretro | <details><summary>ext. list</summary> `dx1,2d,2hd,tfd,d88,88d,hdm, xdf,dup,cmd`</details> | <details><summary>Bios list</summary> IPLROM.X1<br>IPLROM.X1T (need to be placed in a folder named xmil within the BIOS folder)</details>
-Sharp | [X68000](#Sharp-X68000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X68000.png" width="60"> | `X68000` | px68k_libretro | <details><summary>ext. list</summary> `dim,img,d88,88d,hdm,dup,2hd, xdf,hdf,cmd,m3u,zip,7z`</details> | <details><summary>Bios list</summary> iplrom.dat<br>cgrom.dat<br>iplrom30.dat (optional)<br>iplromco.dat (optional)<br>iplromxv.dat (optional)<br>(need to be placed in a folder named keropi within the BIOS folder)</details>
-Sinclair | [ZX Spectrum](#ZX-Spectrum)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ZXS.png" width="60"> | `ZXS` | fuse_libretro | <details><summary>ext. list</summary> `csw,dsk,fdi,img,ipf,mgt,rom, rzx,scl,slt,sp,tap,trd,tzx, scl,slt,sna,szx,udi,z80`</details> | None
-Texas Instruments | [TI-83](#TI-83)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TI83.png" width="60"> | `TI83` | numero_libretro | <details><summary>ext. list</summary> `bin,c,dsk,g,ctg`</details> | <details><summary>Bios list</summary> ti83se.rom<br>ti83plus.rom<br>ti83.rom</details>
-Thomson | [MO/TO](#Thomson-MO/TO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/THOMSON.png" width="60"> | `THOMSON` | theodore_libretro | <details><summary>ext. list</summary> `fd,k7,m7,qd,sap,m5,wav`</details> | None
-Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60"> | `VIDEOTON` | ep128emu_core_libretro | - |<details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>
+| Manufacturer         | Platform                                                                                                                                                  | Rom Folder<br>(Case Sensitive) | Emulators                | extensions                                                                                                                              | bios                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ----------------------------- | ---- |
+| Amstrad              | [CPC](#CPC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPC.png" width="60">                              | `CPC`                          | cap32_libretro ⭐         | <details><summary>ext. list</summary> `bin,cpr,dsk,cpc`</details>                                                                       | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Apple                | [Mac OS](#Mac-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VMAC.png" width="60">                       | `VMAC`                         | minivmac_libretro ⭐      | <details><summary>ext. list</summary> `img,rom`</details>                                                                               | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Atari                | [8bit](#Atari-8bit)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARI800.png" width="60">                 | `ATARI800`                     | atari800_libretro ⭐      | <details><summary>ext. list</summary> `a52,asm,atr,atr.gz,atx,bas,bin, car,cas,com,dcm,rom,xex,xfd, xfd.gz,zip`</details>               | <details><summary>Bios list</summary> ATARIOSA.ROM<br>ATARIOSB.ROM<br>ATARIBAS.ROM</details>                                                                                                                                                                                 |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Atari                | [ST](#Atari-ST)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ATARIST.png" width="60">                      | `ATARIST`                      | hatari_libretro ⭐        | <details><summary>ext. list</summary> `st,stx,ipf,ctr,img,raw,rom, msa,dim`</details>                                                   | <details><summary>Bios list</summary> tos.img</details>                                                                                                                                                                                                                      |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [Amiga](#Amiga)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGA.png" width="60">                        | `AMIGA`                        | puae2021_libretro ⭐      | <details><summary>ext. list</summary> `adf,adz,ipf,uae,hdf,hdz,dms, exe,cpio,rom,lha,m3u,zip`</details>                                 | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details> |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [Amiga CD](#Amiga-CD)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGACD.png" width="60">                | `AMIGACD`                      | puae_libretro ⭐          | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso,wav`</details>                                                               | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details> |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [Amiga CDTV](#Amiga-CDTV)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/AMIGACDTV.png" width="60">          | `AMIGACDTV`                    | puae_libretro ⭐          | <details><summary>ext. list</summary> `bin,ccd,cue,img,iso,wav`</details>                                                               | <details><summary>Bios list</summary> kick33180.A500<br>kick34005.A500<br>kick34005.CDTV<br>kick37175.A500<br>kick37350.A600<br>kick39106.A1200<br>kick39106.A4000<br>kick40060.CD32<br>kick40060.CD32.ext<br>kick40063.A600<br>kick40068.A1200<br>kick40068.A4000</details> |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [Commodore 64](#Commodore-64)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/C64.png" width="60">            | `C64`                          | vice_x64_libretro ⭐      | <details><summary>ext. list</summary> `arc,ark,bin,c64,crt,d64,d71,d81, dmp,g64,lnx,nbz,nib,p00,prg, reu,sda,sfx,t64,tap,z64`</details> | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [PET](#PET)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPET.png" width="60">                             | `CPET`                         | vice_xpet_libretro ⭐     | <details><summary>ext. list</summary> `a0,b0,crt,d64,d81,prg,tap,t64`</details>                                                         | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [Plus/4](#Plus-4)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CPLUS4.png" width="60">                     | `CPLUS4`                       | vice_xplus4_libretro ⭐   | <details><summary>ext. list</summary> `crt,d64,g64,lnx,prg,tap,z64`</details>                                                           | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Commodore            | [Vic-20](#Vic-20)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIC20.png" width="60">                      | `VIC20`                        | vice_xvic_libretro ⭐     | <details><summary>ext. list</summary> `crt,d64,prg,t64,tap,d81`</details>                                                               | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Intelligent Software | [Enterprise 128](#Enterprise-128)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ENTERPRISE.png" width="60"> | `ENTERPRISE`                   | ep128emu_core_libretro ⭐ | <details><summary>ext. list</summary> `img,dsk,tap,dtf,cas,wav,tvcwav, cdt,tzx,bas,com,trn,128,.`</details>                             | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Enterprise BIOS</a></details>                                                                                                                                               |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Microsoft            | [MSX](#MSX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX.png" width="60">                              | `MSX`                          | bluemsx_libretro ⭐       | <details><summary>ext. list</summary> `mx1,rom,dsk,col,cas`</details>                                                                   | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>                                                                                                                                          |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Microsoft            | [MSX2](#MSX2)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/MSX2.png" width="60">                           | `MSX2`                         | bluemsx_libretro ⭐       | <details><summary>ext. list</summary> `mx2,rom,cas,dsk`</details>                                                                       | <details><summary>Bios info</summary> Databases and Machines folders from a full installation of blueMSX (more info here)</details>                                                                                                                                          |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Microsoft            | [Dos](#PC-Dos)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOS.png" width="60">                           | `DOS`                          | dosbox_pure_libretro ⭐   | <details><summary>ext. list</summary> `pc(exe                                                                                           | com                                                                                                                                                                                                                                                                          | iso | bin | mdf | ima | img | gog | dsk | z5  | z8  | bas | dat), dos(exe | com | iso | bin | mdf | ima | img | gog | dsk | z5  | z8  | bas | dat), wad,game,zip`</details> | None |
+| NEC                  | [PC-8801](#NEC-PC-8801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC88.png" width="60">                 | `PC88`                         | quasi88_libretro ⭐       | <details><summary>ext. list</summary> `d88,88d,m3u`</details>                                                                           | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| NEC                  | [PC-9801](#NEC-PC-9801)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PC98.png" width="60">                 | `PC98`                         | nekop2_libretro ⭐        | <details><summary>ext. list</summary> `d98,98d,fdi,fdd,2hd,tfd,d88, 88d,hdm,xdf,dup,cmd,hdi, thd,nhd,hdd,hdn`</details>                 | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/neko_project_ii_kai/#bios">PC98 BIOS</a><br>IMPORTANT: Contrary to the link, the Bios files must be placed in BIOS/np2 NOT in BIOS/np2kai</details>                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Palm                 | [Palm OS](#Palm-OS)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PALMOS.png" width="60">                   | `PALMOS`                       | mu_libretro ⭐            | <details><summary>ext. list</summary> `prc,pdb,pqa,img`</details>                                                                       | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Sharp                | [X1](#Sharp-X1)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X1.png" width="60">                           | `X1`                           | x1_libretro ⭐            | <details><summary>ext. list</summary> `dx1,2d,2hd,tfd,d88,88d,hdm, xdf,dup,cmd`</details>                                               | <details><summary>Bios list</summary> IPLROM.X1<br>IPLROM.X1T (need to be placed in a folder named xmil within the BIOS folder)</details>                                                                                                                                    |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Sharp                | [X68000](#Sharp-X68000)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/X68000.png" width="60">               | `X68000`                       | px68k_libretro ⭐         | <details><summary>ext. list</summary> `dim,img,d88,88d,hdm,dup,2hd, xdf,hdf,cmd,m3u,zip,7z`</details>                                   | <details><summary>Bios list</summary> iplrom.dat<br>cgrom.dat<br>iplrom30.dat (optional)<br>iplromco.dat (optional)<br>iplromxv.dat (optional)<br>(need to be placed in a folder named keropi within the BIOS folder)</details>                                              |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Sinclair             | [ZX Spectrum](#ZX-Spectrum)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/ZXS.png" width="60">              | `ZXS`                          | fuse_libretro ⭐          | <details><summary>ext. list</summary> `csw,dsk,fdi,img,ipf,mgt,rom, rzx,scl,slt,sp,tap,trd,tzx, scl,slt,sna,szx,udi,z80`</details>      | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Texas Instruments    | [TI-83](#TI-83)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TI83.png" width="60">                         | `TI83`                         | numero_libretro ⭐        | <details><summary>ext. list</summary> `bin,c,dsk,g,ctg`</details>                                                                       | <details><summary>Bios list</summary> ti83se.rom<br>ti83plus.rom<br>ti83.rom</details>                                                                                                                                                                                       |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Thomson              | [MO/TO](#Thomson-MO/TO)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/THOMSON.png" width="60">              | `THOMSON`                      | theodore_libretro ⭐      | <details><summary>ext. list</summary> `fd,k7,m7,qd,sap,m5,wav`</details>                                                                | None                                                                                                                                                                                                                                                                         |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
+| Videoton             | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/VIDEOTON.png" width="60">                | `VIDEOTON`                     | ep128emu_core_libretro ⭐ | -                                                                                                                                       | <details><summary>Bios info</summary> <a href="https://docs.libretro.com/library/ep128emu/#bios">Videoton TVC BIOS</a></details>                                                                                                                                             |     |     |     |     |     |     |     |     |     |     |               |     |     |     |     |     |     |     |     |     |     |     |                               |      |
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
@@ -180,14 +180,14 @@ Videoton | [TVC](#Videoton-TVC)<br><img src="https://raw.githubusercontent.com/c
 
 ![Ports](https://user-images.githubusercontent.com/98862735/177056415-02a5f05e-7e95-4184-900a-c0e7945d9207.png)
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Themaister | [Dinothawr](#Dinothawr)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DINOTHAWR.png" width="60"> | `DINOTHAWR` | dinothawr_libretro | <details><summary>ext. list</summary> `game`</details> | None
-id Software | [DOOM](#DOOM)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOOM.png" width="60"> | `DOOM` | prboom_libretro | <details><summary>ext. list</summary> ``</details> | None
-Delphine Software | [Flashback](#Flashback)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FLASHBACK.png" width="60"> | `FLASHBACK` | reminiscence_libretro | <details><summary>ext. list</summary> `map,aba,seq,lev`</details> | None
-ID Software | [Quake](#Quake)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TYRQUAKE.png" width="60"> | `TYRQUAKE` | tyrquake_libretro | <details><summary>ext. list</summary> ``</details> | None
-Core Design | [Rick Dangerous](#Rick-Dangerous)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/XRICK.png" width="60"> | `XRICK` | xrick_libretro | <details><summary>ext. list</summary> ``</details> | None
-Daisuke "Pixel" Amaya | [Cave Story](#Cave-Story)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CAVESTORY.png" width="60"> | `CAVESTORY` | nxengine_libretro | <details><summary>ext. list</summary> `exe`</details> | None
+| Manufacturer          | Platform                                                                                                                                             | Rom Folder<br>(Case Sensitive) | Emulators               | extensions                                                        | bios |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ----------------------- | ----------------------------------------------------------------- | ---- |
+| Themaister            | [Dinothawr](#Dinothawr)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DINOTHAWR.png" width="60">       | `DINOTHAWR`                    | dinothawr_libretro ⭐    | <details><summary>ext. list</summary> `game`</details>            | None |
+| id Software           | [DOOM](#DOOM)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/DOOM.png" width="60">                      | `DOOM`                         | prboom_libretro ⭐       | <details><summary>ext. list</summary> ``</details>                | None |
+| Delphine Software     | [Flashback](#Flashback)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/FLASHBACK.png" width="60">       | `FLASHBACK`                    | reminiscence_libretro ⭐ | <details><summary>ext. list</summary> `map,aba,seq,lev`</details> | None |
+| ID Software           | [Quake](#Quake)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TYRQUAKE.png" width="60">                | `TYRQUAKE`                     | tyrquake_libretro ⭐     | <details><summary>ext. list</summary> ``</details>                | None |
+| Core Design           | [Rick Dangerous](#Rick-Dangerous)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/XRICK.png" width="60"> | `XRICK`                        | xrick_libretro ⭐        | <details><summary>ext. list</summary> ``</details>                | None |
+| Daisuke "Pixel" Amaya | [Cave Story](#Cave-Story)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CAVESTORY.png" width="60">     | `CAVESTORY`                    | nxengine_libretro ⭐     | <details><summary>ext. list</summary> `exe`</details>             | None |
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
@@ -195,16 +195,16 @@ Daisuke "Pixel" Amaya | [Cave Story](#Cave-Story)<br><img src="https://raw.githu
 
 ![Miscellaneous](https://user-images.githubusercontent.com/98862735/188297284-06920728-6a26-414f-832c-2a8f196576e4.png)
 
-Manufacturer | Platform | Rom Folder<br>(Case Sensitive) | Emulators | extensions | bios
--- | -- | -- | -- | -- | --
-Virtual | [ChaiLove](#ChaiLove)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CHAILOVE.png" width="60"> | `CHAILOVE` | chailove_libretro | <details><summary>ext. list</summary> `chailove, chai`</details> | None
-Virtual | [EasyRPG](#EasyRPG)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/EASYRPG.png" width="60"> | `EASYRPG` | easyrpg_libretro | <details><summary>ext. list</summary> `ini`</details> | None
-Virtual | [LowRes NX](#LowRes-NX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LOWRESNX.png" width="60"> | `LOWRESNX` | lowresnx_libretro | <details><summary>ext. list</summary> `nx`</details> | None
-Virtual | [Lutro](#Lutro)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LUTRO.png" width="60"> | `LUTRO` | lutro_libretro | <details><summary>ext. list</summary> `lutro, lua`</details> | None
-Virtual | [OpenBOR](#OpenBOR)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/OPENBOR.png" width="60"> | `OPENBOR` | OpenBOR Standalone | <details><summary>ext. list</summary> `pak`</details> | None
-Virtual | [Pico-8](#Pico-8)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PICO.png" width="60"> | `PICO` | Fake-08,  Pico8 Wrapper,  retro8_libretro | <details><summary>ext. list</summary> `p8, png`</details> | None
-Virtual | [ScummVM](#ScummVM)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SCUMMVM.png" width="60"> | `SCUMMVM` | scummvm_libretro | <details><summary>ext. list</summary> `svm, scummvm(scummvm), residualvm(residualvm)`</details> | <details><summary>Bios infos</summary>scummvm folder (included in CrossMix)</details>
-Virtual | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TIC.png" width="60"> | `TIC` | tic80_libretro | <details><summary>ext. list</summary> `tic`</details> | None
+| Manufacturer | Platform                                                                                                                                      | Rom Folder<br>(Case Sensitive) | Emulators                                           | extensions                                                                                      | bios                                                                                  |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | --------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Virtual      | [ChaiLove](#ChaiLove)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/CHAILOVE.png" width="60">   | `CHAILOVE`                     | chailove_libretro ⭐                                 | <details><summary>ext. list</summary> `chailove, chai`</details>                                | None                                                                                  |
+| Virtual      | [EasyRPG](#EasyRPG)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/EASYRPG.png" width="60">      | `EASYRPG`                      | easyrpg_libretro ⭐                                  | <details><summary>ext. list</summary> `ini`</details>                                           | None                                                                                  |
+| Virtual      | [LowRes NX](#LowRes-NX)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LOWRESNX.png" width="60"> | `LOWRESNX`                     | lowresnx_libretro ⭐                                 | <details><summary>ext. list</summary> `nx`</details>                                            | None                                                                                  |
+| Virtual      | [Lutro](#Lutro)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/LUTRO.png" width="60">            | `LUTRO`                        | lutro_libretro ⭐                                    | <details><summary>ext. list</summary> `lutro, lua`</details>                                    | None                                                                                  |
+| Virtual      | [OpenBOR](#OpenBOR)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/OPENBOR.png" width="60">      | `OPENBOR`                      | OpenBOR Standalone ⭐                                | <details><summary>ext. list</summary> `pak`</details>                                           | None                                                                                  |
+| Virtual      | [Pico-8](#Pico-8)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/PICO.png" width="60">           | `PICO`                         | fake08_libretro ⭐, retro8_libretro, Pico-8 Wrapper, | <details><summary>ext. list</summary> `p8, png`</details>                                       | None                                                                                  |
+| Virtual      | [ScummVM](#ScummVM)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/SCUMMVM.png" width="60">      | `SCUMMVM`                      | scummvm_libretro ⭐                                  | <details><summary>ext. list</summary> `svm, scummvm(scummvm), residualvm(residualvm)`</details> | <details><summary>Bios infos</summary>scummvm folder (included in CrossMix)</details> |
+| Virtual      | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/TIC.png" width="60">            | `TIC`                          | tic80_libretro ⭐                                    | <details><summary>ext. list</summary> `tic`</details>                                           | None                                                                                  |
 
 --------------------------
 
@@ -222,82 +222,80 @@ Virtual | [TIC-80](#TIC-80)<br><img src="https://raw.githubusercontent.com/cizia
 <summary><b>Table of Contents</b> 📃</summary><br/>
 <table><td><br/>
 
-  * [Bios files](#bios-files)
-  * [Rom files](#rom-files)
-* [Arcade Systems](#arcade-systems)
-  * [<strong>Arcade</strong> (Default) ✔](#arcade-default-)
-  * [Arcade (Alternatives) ⚠](#arcade-alternatives-)
-  * [<strong>Capcom \- CP System</strong>](#capcom---cp-system)
-  * [<strong>Capcom \- CP System II</strong>](#capcom---cp-system-ii)
-  * [<strong>Capcom \- CP System III</strong>](#capcom---cp-system-iii)
-  * [Daphne ⚠](#daphne-)
-* [Consoles and PC Systems](#consoles-and-pc-systems)
-  * [<strong>Amstrad CPC</strong>](#amstrad-cpc)
-  * [Atari 800 ⚠](#atari-800-)
-  * [<strong>Atari 2600</strong>](#atari-2600)
-  * [<strong>Atari 5200</strong>](#atari-5200)
-  * [<strong>Atari 7800</strong>](#atari-7800)
-  * [Atari Jaguar ⚠](#atari-jaguar-)
-  * [Atari ST/STE/TT/Falcon ⚠](#atari-ststettfalcon-)
-  * [<strong>Coleco \- ColecoVision</strong>](#coleco---colecovision)
-  * [<strong>Commodore 64/VIC\-20/PET</strong>](#commodore-64vic-20pet)
-  * [<strong>Commodore \- Amiga &amp; Amiga CD32</strong>  ✔](#commodore---amiga--amiga-cd32--)
-  * [Commodore \- Amiga CD32 (uae4arm) ⚠](#commodore---amiga-cd32-uae4arm-)
-  * [<strong>Fairchild Channel F</strong>](#fairchild-channel-f)
-  * [<strong>General Consumer Electronics \- Vectrex</strong>](#general-consumer-electronics---vectrex)
-  * [<strong>Magnavox Odyssey 2</strong>](#magnavox-odyssey-2)
-  * [<strong>Mattel \- Intellivision</strong>](#mattel---intellivision)
-  * [<strong>Microsoft \- MS\-DOS</strong>](#microsoft---ms-dos)
-  * [<strong>NEC \- PC Engine SuperGrafx</strong>](#nec---pc-engine-supergrafx)
-  * [NEC \- PC\-8000 &amp; PC\-8800 series ⚠](#nec---pc-8000--pc-8800-series-)
-  * [NEC \- PC\-98 ⚠](#nec---pc-98-)
-  * [NEC \- PC\-FX ⚠](#nec---pc-fx-)
-  * [<strong>NEC \- TurboGrafx\-16</strong>](#nec---turbografx-16)
-  * [<strong>Nintendo Entertainment System (NES)</strong>](#nintendo-entertainment-system-nes)
-  * [<strong>Nintendo \- Super Nintendo Entertainment System (SNES)</strong>](#nintendo---super-nintendo-entertainment-system-snes)
-  * [<strong>Nintendo \- Virtual Boy</strong>](#nintendo---virtual-boy)
-  * [Panasonic \- 3DO Interactive Multiplayer ⚠](#panasonic---3do-interactive-multiplayer-)
-  * [<strong>Philips Videopac\+ G7400</strong>](#philips-videopac-g7400)
-  * [<strong>Sega Genesis</strong>](#sega-genesis)
-  * [<strong>Sega \- Master System</strong>](#sega---master-system)
-  * [<strong>Sega \- SG 1000</strong>](#sega---sg-1000)
-  * [Sharp X1 ⚠](#sharp-x1-)
-  * [Sharp X68000 ⚠](#sharp-x68000-)
-  * [<strong>Sinclair \- ZX Spectrum</strong>](#sinclair---zx-spectrum)
-  * [Sinclair \- ZX\-81 ⚠](#sinclair---zx-81-)
-  * [<strong>SNK \- Neo Geo</strong>](#snk---neo-geo)
-  * [<strong>SNK \- Neo Geo CD</strong>](#snk---neo-geo-cd)
-  * [<strong>Sony \- PlayStation</strong>](#sony---playstation)
-  * [Uzebox ⚠](#uzebox-)
-* [Handheld Systems](#handheld-systems)
-  * [<strong>Atari Lynx</strong>](#atari-lynx)
-  * [<strong>Bandai \- WonderSwan / Color</strong>](#bandai---wonderswan--color)
-  * [<strong>Nintendo \- Game &amp; Watch</strong>](#nintendo---game--watch)
-  * [<strong>Nintendo \- Game Boy</strong>](#nintendo---game-boy)
-  * [<strong>Nintendo \- Game Boy Advance</strong>](#nintendo---game-boy-advance)
-  * [<strong>Nintendo \- Game Boy Color</strong>](#nintendo---game-boy-color)
-  * [<strong>Nintendo \- Pokemon Mini</strong>](#nintendo---pokemon-mini)
-  * [<strong>Sega \- Game Gear</strong>](#sega---game-gear)
-  * [<strong>SNK \- Neo Geo Pocket / Color</strong>](#snk---neo-geo-pocket--color)
-  * [<strong>Welback Holdings \- Mega Duck WG\-108</strong>](#welback-holdings---mega-duck-wg-108)
-  * [<strong>Watara Supervision</strong>](#watara-supervision)
-* [Add\-ons and Peripherals](#add-ons-and-peripherals)
-  * [<strong>Bandai \- SuFami Turbo</strong>](#bandai---sufami-turbo)
-  * [Dreamcast \- VMU ⚠](#dreamcast---vmu-)
-  * [<strong>NEC \- TurboGrafx CD</strong>](#nec---turbografx-cd)
-  * [<strong>Nintendo \- Family Computer Disk System</strong>](#nintendo---family-computer-disk-system)
-  * [<strong>Nintendo \- Satellaview</strong>](#nintendo---satellaview)
-  * [<strong>Nintendo \- Super Game Boy</strong>](#nintendo---super-game-boy)
-  * [<strong>Sega \- 32X</strong>](#sega---32x)
-  * [<strong>Sega CD</strong>](#sega-cd)
-* [Miscellaneous](#miscellaneous)
-  * [<strong>ASCII Corporation / Microsoft \- MSX</strong>](#ascii-corporation--microsoft---msx)
-  * [EasyRPG ⚠](#easyrpg-)
-  * [OpenBOR ⚠](#openbor-)
-  * [<strong>Pico\-8</strong>](#pico-8)
-  * [<strong>ScummVM</strong>](#scummvm)
-  * [SquirrelJME ⚠](#squirreljme-)
-  * [<strong>TIC\-80</strong>](#tic-80)
+- [Arcade Systems](#arcade-systems)
+  - [Arcade folder names and Cores Available in CrossMix-OS](#arcade-folder-names-and-cores-available-in-crossmix-os)
+  - [**Arcade** (Default) ✔](#arcade-default-)
+  - [Arcade - MAME (mame0.219) ⚠](#arcade---mame-mame0219-)
+  - [Arcade - MAME2010 (mame0139)](#arcade---mame2010-mame0139)
+  - [**Capcom - CP System**](#capcom---cp-system)
+  - [**Capcom - CP System II**](#capcom---cp-system-ii)
+  - [**Capcom - CP System III**](#capcom---cp-system-iii)
+  - [Daphne ⚠](#daphne-)
+- [Consoles and PC Systems](#consoles-and-pc-systems)
+  - [**Amstrad CPC**](#amstrad-cpc)
+  - [Atari 800 ⚠](#atari-800-)
+  - [**Atari 2600**](#atari-2600)
+  - [**Atari 5200**](#atari-5200)
+  - [**Atari 7800**](#atari-7800)
+  - [Atari ST/STE/TT/Falcon ⚠](#atari-ststettfalcon-)
+  - [**Coleco - ColecoVision**](#coleco---colecovision)
+  - [**Commodore 64/VIC-20/PET**](#commodore-64vic-20pet)
+  - [**Commodore - Amiga \& Amiga CD32**  ✔](#commodore---amiga--amiga-cd32--)
+  - [Commodore - Amiga CD32 (uae4arm) ⚠](#commodore---amiga-cd32-uae4arm-)
+  - [**Fairchild Channel F**](#fairchild-channel-f)
+  - [**General Consumer Electronics - Vectrex**](#general-consumer-electronics---vectrex)
+  - [**Magnavox Odyssey 2**](#magnavox-odyssey-2)
+  - [**Mattel - Intellivision**](#mattel---intellivision)
+  - [**Microsoft - MS-DOS**](#microsoft---ms-dos)
+  - [**NEC - PC Engine SuperGrafx**](#nec---pc-engine-supergrafx)
+  - [NEC - PC-8000 \& PC-8800 series ⚠](#nec---pc-8000--pc-8800-series-)
+  - [NEC - PC-98 ⚠](#nec---pc-98-)
+  - [NEC - PC-FX ⚠](#nec---pc-fx-)
+  - [**NEC - TurboGrafx-16**](#nec---turbografx-16)
+  - [**Nintendo 64**](#nintendo-64)
+  - [**Nintendo Entertainment System (NES)**](#nintendo-entertainment-system-nes)
+  - [**Nintendo - Super Nintendo Entertainment System (SNES)**](#nintendo---super-nintendo-entertainment-system-snes)
+  - [**Nintendo - Virtual Boy**](#nintendo---virtual-boy)
+  - [Panasonic - 3DO Interactive Multiplayer ⚠](#panasonic---3do-interactive-multiplayer-)
+  - [**Philips Videopac+ G7400**](#philips-videopac-g7400)
+  - [**Sega Genesis**](#sega-genesis)
+  - [**Sega - Master System**](#sega---master-system)
+  - [**Sega - SG 1000**](#sega---sg-1000)
+  - [Sharp X1 ⚠](#sharp-x1-)
+  - [Sharp X68000 ⚠](#sharp-x68000-)
+  - [**Sinclair - ZX Spectrum**](#sinclair---zx-spectrum)
+  - [**SNK - Neo Geo**](#snk---neo-geo)
+  - [**SNK - Neo Geo CD**](#snk---neo-geo-cd)
+  - [**Sony - PlayStation**](#sony---playstation)
+  - [Uzebox ⚠](#uzebox-)
+- [Handheld Systems](#handheld-systems)
+  - [**Atari Lynx**](#atari-lynx)
+  - [**Bandai - WonderSwan / Color**](#bandai---wonderswan--color)
+  - [**Nintendo - Game \& Watch**](#nintendo---game--watch)
+  - [**Nintendo - Game Boy**](#nintendo---game-boy)
+  - [**Nintendo - Game Boy Advance**](#nintendo---game-boy-advance)
+  - [**Nintendo - Game Boy Color**](#nintendo---game-boy-color)
+  - [**Nintendo - Pokemon Mini**](#nintendo---pokemon-mini)
+  - [**Sega - Game Gear**](#sega---game-gear)
+  - [**SNK - Neo Geo Pocket / Color**](#snk---neo-geo-pocket--color)
+  - [**Welback Holdings - Mega Duck WG-108**](#welback-holdings---mega-duck-wg-108)
+  - [**Watara Supervision**](#watara-supervision)
+- [Add-ons and Peripherals](#add-ons-and-peripherals)
+  - [**Bandai - SuFami Turbo**](#bandai---sufami-turbo)
+  - [Dreamcast - VMU ⚠](#dreamcast---vmu-)
+  - [**NEC - TurboGrafx CD**](#nec---turbografx-cd)
+  - [**Nintendo - Family Computer Disk System**](#nintendo---family-computer-disk-system)
+  - [**Nintendo - Satellaview**](#nintendo---satellaview)
+  - [**Nintendo - Super Game Boy**](#nintendo---super-game-boy)
+  - [**Sega - 32X**](#sega---32x)
+  - [**Sega CD**](#sega-cd)
+- [Miscellaneous](#miscellaneous)
+  - [**ASCII Corporation / Microsoft - MSX**](#ascii-corporation--microsoft---msx)
+  - [EasyRPG ⚠](#easyrpg-)
+  - [OpenBOR ⚠](#openbor-)
+  - [**Pico-8**](#pico-8)
+  - [**ScummVM**](#scummvm)
+  - [**TIC-80**](#tic-80)
 
 </td></table>
 </details>
@@ -324,13 +322,13 @@ Arcade emulators are integrated in CrossMix as follows:
 
 ### Arcade folder names and Cores Available in CrossMix-OS
 
-| Folder name  | Cores available                                |
-|--------------|------------------------------------------------|
-| MAME2003PLUS | Mame 2003 Plus (0.78plus) / Mame 2003          |
-| MAME2010     | Mame 2010 (0.139)                              |
+| Folder name  | Cores available                                                                          |
+| ------------ | ---------------------------------------------------------------------------------------- |
+| MAME2003PLUS | Mame 2003 Plus (0.78plus) / Mame 2003                                                    |
+| MAME2010     | Mame 2010 (0.139)                                                                        |
 | MAME         | Mame (0.259) / Mame (0.219) / Mame 2000 (0.37b5) / Mame 2015 (0.160) / Mame 2016 (0.174) |
-| FBNEO        | FBNEO / FB Alpha                               |
-| MESS 2015    | Not created, could be interesting for advanced retrogamers with rare platforms |
+| FBNEO        | FBNEO / FB Alpha                                                                         |
+| MESS 2015    | Not created, could be interesting for advanced retrogamers with rare platforms           |
 
 >    Analysis:
 >
@@ -388,7 +386,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <table><td><br/>
 
-- Emulator: lr-mame
+- Emulator: **lr-mame219**
 - Rom Folder: `MAME`
 - Extensions: `.zip` `.7z`
 
@@ -431,7 +429,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/98862735/190531524-bdbbde6d-2209-4bc5-afde-314041186468.png" align="right" width="200">
 
 - Alias: *CPS-1*
-- Emulator: **fbalpha2012_cps1_libretro**
+- Emulator: **lr-fbalpha2012**, lr-fbneo
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - Rom Folder: `CPS1`
 - Extensions: `.zip` `.7z` `.bin/.cue`
@@ -449,7 +447,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/98862735/190531654-26fb22b4-27d1-4096-b607-55eb4b2d9797.png" align="right" width="200">
 
 - Alias: *CPS-2*
-- Emulator: **fbalpha2012_cps2_libretro**
+- Emulator: **lr-fbalpha2012**, lr-fbneo
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - Rom Folder: `CPS2`
 - Extensions: `.zip` `.7z` `.bin/.cue`
@@ -467,7 +465,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/98862735/190531748-f97734d3-96d2-45be-bf65-851bce509b77.png" align="right" width="200">
 
 - Alias: *CPS-3*
-- Emulator: **fbalpha2012_cps3_libretro**
+- Emulator: **lr-fbalpha2012**, lr-fbneo
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro core"` (use quotes when searching, to find an exact match)
 - Rom Folder: `CPS3`
 - Extensions: `.zip` `.7z` `.bin/.cue`
@@ -482,7 +480,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <table><td><br/>
 
-- Emulator: **daphne_libretro.so**
+- Emulator: **lr-km\_daphne\_xtreme\_amped**
 - Rom Folder: `DAPHNE`  
 > **Notes**  
 > Check out the [Daphne overview video](https://www.youtube.com/watch?v=aFtvL267D6w) by *RetroBreeze*.
@@ -504,7 +502,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/98862735/190533717-0031945c-eb8b-4aa8-871f-3838de42e562.png" align="right" width="180">
 
-- Emulator: **lr-crocods**
+- Emulator: **lr-cap32**
 - Rom Folder: `CPC`
 - Extensions: `.sna` `.dsk` `.kcr`
 - Bios: None
@@ -518,7 +516,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <table><td><br/>
 
 - Emulator: **lr-atari800**
-- Rom Folder: `EIGHTHUNDRED`
+- Rom Folder: `ATARI800`
 - Extensions: `.atr` `.zip` `.7z`
 - Bios: `ATARIOSA.ROM` and `ATARIOSB.ROM` and `ATARIBAS.ROM`
 
@@ -534,8 +532,8 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188292524-bbaa61be-9e75-448a-9980-72468c45e64b.png" align="right" width="240">
 
 - Alias: Atari Video Computer System (Atari VCS)
-- Emulator: **lr-stella2014**
-- Rom Folder: `ATARI`
+- Emulator: **lr-stella**
+- Rom Folder: `ATARI2600`
 - Extensions: `.a26` `.bin` `.zip` `.7z`
 - Bios: None
 
@@ -550,8 +548,8 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188292538-1aa6d1c9-f615-432b-93b2-c2fc6f5b6984.png" align="right" width="240">
 
 - Alias: *Atari 5200 SuperSystem*
-- Emulator: **lr-atari800**
-- Rom Folder: `FIFTYTWOHUNDRED`
+- Emulator: **lr-a5200**
+- Rom Folder: `ATARI5200`
 - Extensions: `.a52` `.zip` `.7z` `.bin`
 - Bios: `5200.rom` and `ATARIBAS.ROM`
 
@@ -567,27 +565,11 @@ Arcade emulators are integrated in CrossMix as follows:
 
 - Alias: *Atari 7800 ProSystem*
 - Emulator: **lr-prosystem**
-- Rom Folder: `SEVENTYEIGHTHUNDRED`
+- Rom Folder: `ATARI7800`
 - Extensions: `.a78` `.zip`
 - Bios: `7800 BIOS (U).rom`
 > **Notes**  
 > Roms must contain headers or they will not function. For an explanation of headers and why they are important, see this [comment](https://github.com/OpenEmu/OpenEmu/issues/4049#issuecomment-560232690)
-
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-</td></table>
-
-
-### Atari Jaguar ⚠
-
-<table><td><br/>
-
-<img src="https://user-images.githubusercontent.com/44569252/188292553-6bc03fc5-d4de-4b8d-b546-df5852a9bfa7.png" align="right" width="240">
-
-- Emulator: **Virtual Jaguar**
-- Rom Folder: `JAGUAR`
-- Extensions: `.j64` `.jag` `.rom` `.abs` `.cof` `.bin` `.prg` (must be lowercase)
-- Bios: `virtualjaguar_bios`
-> **Note:** *Slow to emulate*
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
@@ -634,8 +616,8 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <table><td><br/>
 
-- Emulator: lr-vice\_x64
-- Rom Folder: `COMMODORE`
+- Emulator: **lr-vice\_x64**/**lr-vice\_xvic/lr-vice\_xpet
+- Rom Folder: `C64`/`VIC20`/`CPET`
 - Extensons: `.d64` `.zip` `.7z` `.t64` `.crt` `.prg` `.nib` `.tap`
 - Bios: None
 
@@ -650,7 +632,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188292584-cdc85cef-c384-4134-91c0-1e87d3360d76.png" align="right" width="240">
 
 - Alias: Amiga CD32
-- Emulator: **lr-puae**, lr-uae4arm
+- Emulator: **lr-puae**
 - Rom Folder: `AMIGA`
 - Extensions: `.adf` `.hdf` `.lha` `.zip` (For CD32: `.bin/.cue` `.iso`)
 - Bios: `kick33180.A500`, `kick34005.A500`, `kick34005.CDTV`, `kick37175.A500`, `kick37350.A600`, `kick39106.A1200`, `kick39106.A4000`, `kick40060.CD32`, `kick40060.CD32.ext`, `kick40063.A600`, `kick40068.A1200`, and `kick40068.A4000`
@@ -671,7 +653,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <table><td><br/>
 
-- Emulator: lr-uae4arm
+- Emulator: **lr-puae**
 - Rom Folder: `AMIGACD`
 - Extensions: `.bin/.cue` `.ccd` `.lha` `.nrg` `.mds` `.iso` `.m3u` `.chd`
 - Bios: `kick33180.A500` and `kick34005.A500` and `kick40068.A1200`  
@@ -767,7 +749,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 - Alias: *SuperGrafx*
 - Emulator: **lr-mednafen-supergrafx**
-- Rom Folder: `SGFX`
+- Rom Folder: `SFX`
 - Extensions: `.pce` `.sgx` `.bin/.cue` `.ccd` `.chd` `.zip` `.7z`
 - Bios: `syscard3.pce`
 
@@ -780,7 +762,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <table><td><br/>
 
 - Emulator: quasi88
-- Rom Folder: `PCEIGHTYEIGHT`
+- Rom Folder: `PC88`
 - Extensions: `.d88` `.fdi` `.hdi` `.zip`
 - Bios: None
 
@@ -793,7 +775,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <table><td><br/>
 
 - Emulator: lr-nekop2
-- Rom Folder: `PCNINETYEIGHT`
+- Rom Folder: `PC98`
 - Extensions: `.d98` `.fdi` `.hdi` `.zip`  
   (see link below for complete list of supported extensions)
 - Bios: See the following link for details regarding the required bios files (and core configuration). [https://docs.libretro.com/library/neko_project_ii_kai/#bios](https://docs.libretro.com/library/neko_project_ii_kai/#bios)
@@ -838,7 +820,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/Icons/Default/Logos/N64.png" align="right" width="240">
 
 - Alias: *N64*
-- Emulator: **ParaLLEl N64**, lr-Mupen64Plus, Mupen64Plus (glide64mk2 & Rice)
+- Emulator: **lr-paralleln64**, lr-mupen64plus, Mupen64Plus (glide64mk2 & Rice)
 - Rom Folder: `N64`
 - Extensions: `.zip` `.7z` `.n64` `.z64` `.v64`
 - Bios: None
@@ -858,7 +840,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188292739-d197122a-65b4-4946-b5b2-0b28fde498fc.png" align="right" width="240">
 
 - Alias: *Famicom*
-- Emulator: **lr-fceumm**, lr-nestopia, lr-quicknes
+- Emulator: **lr-fceumm**, lr-nestopia, lr-quicknes, lr-mesen
 - Rom Folder: `FC`
 - Extensions: `.nes` `.zip` `.7z`
 - Bios: None
@@ -876,7 +858,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188292752-1876f4d6-62bb-40d2-afea-e7bdfd64f1f1.png" align="right" width="240">
 
 - Alias: *Super Nintendo*, *Super Famicom* (SFC)
-- Emulator: **lr-mednafen-supafaust**, snes9x_libretro.so, lr-snes9x2005PLUS lr-snes9x2010, lr-snes9x2002, lr-snes9x2005, lr-snes9x2010 
+- Emulator: **lr-snes9x**, lr-snes9x2002, lr-snes9x2005, lr-snes9x2010, lr-mednafen-supafaust, lr-chimerasnes
 - Rom Folder: `SFC`
 - Extensions: `.sfc` `.smc` `.zip` `.7z`
 - Bios: None
@@ -957,7 +939,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188292790-f4742672-c1b9-483d-8ae8-01ff9288c739.png" align="right" width="240">
 
-- Emulator: **lr-picodrive**, lr-genesis\_plus\_gx, lr-gearsystem
+- Emulator: **lr-picodrive**
 - Rom Folder: `MS`
 - Extensions: `.7z` `.bin` `.sms` `.zip` (must be lowercase)
 - Bios: `bios_E.sms` (optional), `bios_U.sms` (optional), `bios_J.sms` (optional)
@@ -973,8 +955,8 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/98862735/190533057-937cc002-dfe9-44bc-a8e8-7da8fe46fe12.png" align="right" width="240">
 
 
-- Emulator: **Gearsystem**
-- Rom Folder: `SEGASGONE`
+- Emulator: **lr-genesis-plus-gx**
+- Rom Folder: `SG1000`
 - Extensions: `.sms` `.gg` `.sg` `.mv` `.bin` `.rom` (must be lowercase)
 - Bios: None
 
@@ -987,7 +969,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <table><td><br/>
 
 - Emulator: lr-x1
-- Rom Folder: `XONE`
+- Rom Folder: `X1`
 - Extensions: `.dx1` `.zip` `.2d` `.2hd` `.tfd` `.d88` `.88d` `.hdm` `.xdf` `.dup` `.cmd`
 - Bios: `IPLROM.X1`, `IPLROM.X1T` (need to be placed in a folder named `xmil` within the `BIOS` folder)
 
@@ -1023,32 +1005,13 @@ Arcade emulators are integrated in CrossMix as follows:
 </td></table>
 
 
-### Sinclair - ZX-81 ⚠
-
-<table><td><br/>
-
-- Emulator: lr-81
-- Rom Folder: `ZXEIGHTYONE`
-- Extensions: `.p` `.tzx` `.zip`
-- Bios: None
-
-> **Notes**
-> 
-> I was only able to successfully load `.p` based roms. I suggest using `.p` roms and `.zip` files with `.p` roms in them based on my testing.
->
-> Many games can be started by pressing <kbd>SELECT</kbd> to bring up the virtual keyboard, press <kbd>R</kbd> then <kbd>RETURN</kbd>. Otherwise, you'll need to search online on how to load these games if you're not familiar with this system.
-
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-</td></table>
-
-
 ### **SNK - Neo Geo**
 
 <table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292808-3addb46b-9939-4461-bc17-c7323911900f.png" align="right" width="220">
 
-- Emulator: **lr_fbalpha2012_neogeo**
+- Emulator: **lr-fbneo**, lr-fbalpha2012-neogeo, lr-geolith
 - Required ROM Version: `"FBA Arcade Set v0.2.97.29 for FBA 2012 libretro"` (search with quotes for exact match)
 - Alternative ROM Pack: `"Neo-Geo Rom Collection By Ghostware"` (search with quotes for exact match)
 - Rom Folder: `NEOGEO`
@@ -1105,7 +1068,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188292823-4d971dd0-9c8a-4c99-a132-db16416e352a.png" align="right" width="240">
 
 - Alias: *PS*, *PS1*, *PSX*
-- Emulator: **lr-pcsx-rearmed**
+- Emulator: **lr-pcsx-rearmed**, lr-duckstation, lr-swanstation
 - Recommended Romset: `"files for CHD-PSX-USA"`
 - Rom Folder: `PS`
 - Extensions: `.chd` `.pbp` `.bin/.cue` `.img` `.mdf` `.toc` `.cbn` `.m3u` `.ccd` (must be lowercase)
@@ -1157,7 +1120,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188292836-164db9f8-4685-4366-9f5c-b075cf913abf.png" align="right" width="240">
 
-- Emulator: **lr-handy**, lr-mednafen\_lynx
+- Emulator: **lr-handy**
 - Rom Folder: `LYNX`
 - Extensions: `.lnx` `.zip`
 - Bios: `lynxboot.img`
@@ -1205,7 +1168,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188292860-7a8d651b-77f7-4b91-bc63-528cdf8580e8.png" align="right" width="240">
 
-- Emulator: **lr-gambatte**, lr-gearboy, lr-tgbdual
+- Emulator: **lr-gambatte**, lr-mgba, lr-gearboy, lr-tgbdual
 - Rom Folder: `GB`
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gb_bios.bin` (optional)
@@ -1220,7 +1183,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188292863-3858a9b9-b26b-418f-9256-7ed41d3dcee6.png" align="right" width="320">
 
-- Emulator: **lr-mgba**, lr-gpsp, lr-meteor, lr-mednafen-gba, lr-vba\_next
+- Emulator: **lr-mgba**, lr-gpsp, lr-vba\_next, lr-vbam, lr-meteor,
 - Rom Folder: `GBA`
 - Extensions: `.bin` `.gba` `.zip` `.7z`
 - Bios: `gba_bios.bin` (required for lr-gpsp, optional for other cores), `gb_bios.bin` (optional), `gbc_bios.bin` (optional), `sgb_bios.bin` (optional)
@@ -1235,7 +1198,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188292875-63b0a423-1268-46c3-87ed-d5829fffe9df.png" align="right" width="320">
 
-- Emulator: **lr-gambatte**, lr-gearboy, lr-tgbdual
+- Emulator: **lr-gambatte**, lr-mgba, lr-gearboy, lr-tgbdual
 - Rom Folder: `GBC`
 - Extensions: `.gb` `.gbc` `.dmg` `.zip` `.7z`
 - Bios: `gbc_bios.bin` (optional)
@@ -1265,7 +1228,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188292895-f3f44133-c028-4bbf-804e-9c2a9383cb68.png" align="right" width="240">
 
-- Emulator: **lr-picodrive**, lr-genesis\_plus\_gx, lr-gearsystem
+- Emulator: **lr-genesis-plus-gx**,
 - Rom Folder: `GG`
 - Extensions: `.bin` `.gg` `.zip` `.7z`
 - Bios: `bios.gg` (optional)
@@ -1480,7 +1443,7 @@ Arcade emulators are integrated in CrossMix as follows:
 <img src="https://user-images.githubusercontent.com/44569252/188293033-01d4c7e1-cf05-408a-8f2d-a29497c07064.png" align="right" width="240">
 
 - Alias: *MSX2*
-- Emulator: **lr-bluemsx**, lr-fmsx
+- Emulator: **lr-bluemsx**
 - Rom Folder: `MSX`
 - Extensions: `.cas` `.dsk` `.mx1` `.mx2` `.rom` `.zip` `.7z`
 
@@ -1529,7 +1492,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <img src="https://user-images.githubusercontent.com/44569252/188293050-691f7376-544e-4275-a612-bb042576dbe3.png" align="right" width="240">
 
-- Emulator: **fake-08**
+- Emulator: **lr-fake08**
 - Rom Folder: `PICO`
 - Extensions: `.p8` `.png`
 - Bios: None
@@ -1578,18 +1541,6 @@ button in the bottom left corner of the play window and choose ‘save link as�
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
-
-### SquirrelJME ⚠
-
-<table><td><br/>
-
-- Emulator: squirreljme_libretro
-- Note: This core is still under development and not yet capable of running games. You can follow the [developer on reddit](https://www.reddit.com/r/SquirrelJME/)
-
-![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
-</td></table>
-
-
 ### **TIC-80**
 
 <table><td><br/>
@@ -1606,7 +1557,7 @@ button in the bottom left corner of the play window and choose ‘save link as�
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[Installation]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[PortMaster]]
-|---------------------------|---------------------------|---------------------------|
+| Previous: [[Installation]] | <sup><a href="#page-top">Back to top</a></sup> | Next up: [[PortMaster]] |
+| -------------------------- | ---------------------------------------------- | ----------------------- |
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
