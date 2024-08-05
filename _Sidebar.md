@@ -6,7 +6,7 @@
 
 
 ## 🛠️ [Installation](./Installation)
-  <details><summary>Installation types</summary>
+  <details><summary>Installation methods</summary>
 
   * [New install](./Installation#to-make-a-fresh-install)
   * [Update CrossMix](./Installation#to-update-from-a-previous-crossmix-version)
@@ -20,7 +20,7 @@
 
 ## 🎮 [Emulators](./Emulators)
 
-<details><summary>Emu list</summary>
+<details><summary>Emulator list</summary>
 
   * [Consoles](Emulators#Consoles)
   * [Accessories](Emulators#Accessories)
@@ -36,7 +36,7 @@
 
 ## :iphone: [Apps](./apps)
 
-<details><summary>App list</summary>
+<details><summary>CrossMix Apps</summary>
 
   * [System Tools](#system-tools)
   * [SSH](#ssh)
@@ -73,21 +73,21 @@
 ## 🔧 [Advanced Guides](./Advanced-Guides)
 <details><summary>Guides</summary>
 
-- <details><summary>Advanced Users</summary>
+- <details><summary>For advanced users</summary>
 
     * [TrimUI "Best" collection](Advanced-Guides#trimui-best-collection)
     * [Converting CD games to CHD](Advanced-Guides#converting-cd-games-to-chd)
 
   </details>
 
-- <details><summary>Devs</summary>
+- <details><summary>For developers</summary>
 
     * [TrimUI Smart Pro toolchains](Advanced-Guides#trimui-smart-pro-toolchains)
     * [Steps to add a new emulator](Advanced-Guides#steps-to-add-a-new-emulator-in-crossmix-os)
 
   </details>
 
-- <details><summary>Content creators</summary>
+- <details><summary>For content creators</summary>
 
     * [Help on theme creation](Advanced-Guides#help-on-theme-creation)
     * [Create a new icon pack](Advanced-Guides#create-a-new-icon-pack)
@@ -117,7 +117,7 @@
 
 ## 🎁 [Contributing](./Contributing)
 
-<details><summary>Contribute ways</summary>
+<details><summary>Ways to contribute</summary>
 
   * [Help the community](Contributing#help-the-community)
   * [Be demanding\!](Contributing#be-demanding)
