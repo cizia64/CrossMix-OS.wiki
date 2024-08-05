@@ -116,4 +116,4 @@
 | Previous: [[Apps]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[FAQ]]
 |---------------------------|---------------------------|---------------------------|
 
-&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
+&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp; 
