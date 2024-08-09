@@ -25,11 +25,14 @@ Due to the fact that ports are compiled for the TSP and not emulated the perform
 Currently the game compatibility is not perfect however CrossMix Team and PortMaster team are working together to improve it each day.
 
 
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
 > **About compatibility**
 >
 > Why the PortMaster game list is smaller on the TSP compared to other compatible devices ?
 > 
-> The TSP doesn't include 32bits GPU because AllWinner didn't provide it for this GPU. So ports which require GMloader or box86 are not possible at the current time.
+> The TSP doesn't include 32bits GPU libraries because AllWinner didn't provide it for this GPU. So ports which require GMloader or box86 are not possible at the current time.
 >
 > ---
 > You'll find here a [PortMaster compatibility list for the TSP](https://docs.google.com/spreadsheets/d/1oCGa4lMDsZD4V7A559urMNcVzCZluptY8lyFmE45w5o/edit?usp=sharing). 
@@ -37,6 +40,18 @@ Currently the game compatibility is not perfect however CrossMix Team and PortMa
 > All the "ready to run" games have been tested. A lot of work still required to test all the games where asset files are needed. 
 > 
 > Feel free to contact [Cizia](About#core-team) if you want to participate on the filling of this file, contribution are welcome !
+
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+
+
+How to participate in PortMaster improvement ?
+ 
+You've done some modifications to make a port working ? You want to put some effort to make work a specific port ?
+
+Join us on [PortMaster Discord Server](https://discord.gg/JxYBp9HTAY). Once joined, come in the "[PortMaster - TrimUI Beta](https://discord.com/channels/1122861252088172575/1224325700295725188)" channel to discuss with us.
+
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
