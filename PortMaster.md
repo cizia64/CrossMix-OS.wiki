@@ -54,8 +54,11 @@ Currently the game compatibility is not perfect however CrossMix Team and PortMa
  
 You've done some modifications to make a port working ? You want to put some effort to make work a specific port ?
 
-Join us on [PortMaster Discord Server](https://discord.gg/JxYBp9HTAY). Once joined, come in the "[PortMaster - TrimUI Beta](https://discord.com/channels/1122861252088172575/1224325700295725188)" channel to discuss with us.
+Join us on [PortMaster Discord Server](https://discord.gg/JxYBp9HTAY). 
 
+Once joined, click on this link to arrive directly in the "[PortMaster - TrimUI Beta](https://discord.com/channels/1122861252088172575/1224325700295725188)" channel to discuss with us.
+
+(or find it manually: Channel:  `PortMaster - TrimUI Beta` ->    sub thread: `PortMaster - TrimUI Beta`)
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
