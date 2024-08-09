@@ -1,6 +1,10 @@
 <a name="page-top"></a>
 
 
+
+## presentation 
+
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/logo.svg" width="400">
 </p>
@@ -28,7 +32,7 @@ Currently the game compatibility is not perfect however CrossMix Team and PortMa
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-> **About compatibility**
+## About compatibility
 >
 > Why the PortMaster game list is smaller on the TSP compared to other compatible devices ?
 > 
@@ -46,7 +50,7 @@ Currently the game compatibility is not perfect however CrossMix Team and PortMa
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-How to participate in PortMaster improvement ?
+## How to participate in PortMaster improvement ?
  
 You've done some modifications to make a port working ? You want to put some effort to make work a specific port ?
 
