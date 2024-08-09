@@ -345,16 +345,15 @@ Arcade emulators are integrated in CrossMix as follows:
 
 
 
-### **Arcade** (Default) ✔
+### Arcade - MAME2003PLUS (0.78plus) ✔
 
 <table><td><br/>
 
 <img src="https://user-images.githubusercontent.com/44569252/188292473-5ce7149e-2d90-441f-9c17-fc259c674387.png" align="right" width="240">
 
-> _Alternative emulators_ available in Expert
 - Emulator: **lr-mame2003plus** 
 - Required rom set version: `MAME 2003-Plus Reference: Full Non-Merged Romsets`
-- Rom Folder: `ARCADE` 
+- Rom Folder: `MAME2003PLUS` 
 - Extensions: `.zip`
 - Bios: `pgm.zip` (for PGM games only like *Knights of Valour* and *DoDonPachi*)
 - Samples: Audio Samples for Mame2003Plus should be placed in the `/BIOS/mame2003-plus/samples` folder
@@ -380,6 +379,28 @@ Arcade emulators are integrated in CrossMix as follows:
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 </td></table>
 
+### Arcade - MAME2010 (mame0139)
+
+<table><td><br/>
+
+- Emulator: lr-mame2010
+- Rom Folder: `MAME2010`
+- Extensions: `.zip` `.7z`
+
+> **Notes**
+>A “middle-ground” version that is still fast enough to be run on weak hardware while having more modern compatibility than 2003 Plus.
+>
+>Internally using the name “mame0139”, MAME 2010 is an old version of MAME that's a halfway point of being fast while still having a large library. It should not be used on the weaker device.
+>
+>The ROMset for this version may be referred to as “0.139”.
+
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+
+ 
+
+
 
 ### Arcade - MAME (mame0.219) ⚠
 
@@ -398,20 +419,16 @@ Arcade emulators are integrated in CrossMix as follows:
 
 
 
-### Arcade - MAME2010 (mame0139)
+### Arcade - FBNEO (FBNEO / FB Alpha)
 
 <table><td><br/>
 
 - Emulator: lr-mame2010
-- Rom Folder: `MAME2010`
-- Extensions: `.zip` `.7z`
+- Rom Folder: `FBNEO`
+- Extensions: `.zip`
 
 > **Notes**
->A “middle-ground” version that is still fast enough to be run on weak hardware while having more modern compatibility than 2003 Plus.
->
->Internally using the name “mame0139”, MAME 2010 is an old version of MAME that's a halfway point of being fast while still having a large library. It should not be used on the weaker device.
->
->The ROMset for this version may be referred to as “0.139”.
+>FBNeo/FBalpha will complement fighting game fans and supports netplay
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
