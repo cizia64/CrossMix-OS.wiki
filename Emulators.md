@@ -423,7 +423,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 <table><td><br/>
 
-- Emulator: lr-mame2010
+- Emulator: **lr-fbneo**
 - Rom Folder: `FBNEO`
 - Extensions: `.zip`
 
