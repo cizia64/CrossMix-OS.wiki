@@ -1028,15 +1028,9 @@ Arcade emulators are integrated in CrossMix as follows:
 > Check out the [NeoGeo overview video](https://www.youtube.com/watch?v=CGKX6yPG2nE) by *RetroBreeze*.
 
 
-> **Geolith / GnGeo**
+> **Geolith**
 > 
-> The GnGeo is an AES/MVS Neo Geo emulator (without NG-CD support) based of MAME ROMsets.
-> This emulator natively supported GNO files.
-> The reason why this release of gngeo is useful is because of loading times. Tested a few big games like kof2000 and found that it took just a few seconds instead of 45 seconds. 
-> The framerate is also very good.
-> CrossMix will automatically choose GnGeo core when you select a .geo rom file.
-> For more information information about GnGeo compatibility list : [TriForceX/MiyooCFW](https://github.com/TriForceX/MiyooCFW/discussions/369)
-
+> Geolith is a highly accurate Neo Geo AES/MVS emulator written in ISO C11. Geolith takes a different approach to Neo Geo emulation than most existing emulators, aiming for a home-console-first experience and using single file ROMs (which never need to be updated) similar to a typical home console emulator. Despite the focus on the home experience, Geolith also fully supports arcade mode.
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
