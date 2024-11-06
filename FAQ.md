@@ -24,7 +24,7 @@ If you want to scrape images from your PC, follow this guide initially done for 
 </details>
 
 
-### How can I use a `gamelist.xml` to <u>customise game names</u>?
+### How can I use a `gamelist.xml` to <u>customize game names</u>?
 
 <details>
 <summary align="right"><i>Click to see answer</i></summary>
