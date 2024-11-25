@@ -1397,7 +1397,7 @@ Arcade emulators are integrated in CrossMix as follows:
 
 - Alias: *Super 32X*, *Genesis 32X*, *Mega 32X*, *Mega Drive 32X*
 - Emulator: **lr-picodrive**
-- Rom Folder: `THIRTYTWOX`
+- Rom Folder: `SEGA32X`
 - Extensions: `.32x` `.7z` `.bin` `.md` `.smd` `.zip`
 - Bios: None
 
