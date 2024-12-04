@@ -455,7 +455,7 @@ To configure it for Retroarch:
 - then Main Menu -> configuration File -> Save Current Configuration.
 
 
-It is also possible to configure RetroAchievements for PPSSPP but for now it must be done with an USB keyboard in PPSSPP emulator -> Tools -> Retroachivements.
+It is also possible to configure RetroAchievements for PPSSPP but for now it must be done with an USB keyboard in PPSSPP emulator -> Tools -> Retroachivements. Note: plug in your keyboard before launching the PPSSPP emulator.
 
 
 
