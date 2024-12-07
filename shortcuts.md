@@ -29,8 +29,12 @@
         <td>Displays list of alternative launch options/cores</td>
     </tr>
     <tr>
-        <td><kbd>A</kbd><sup>(tap)</sup> + <kbd>L/R</kbd> <sup>(hold until loading icon)</sup></td>
-        <td>Sets default launch option for current emulator</td>
+        <td><kbd>A</kbd><sup>(tap)</sup> + <kbd>L</kbd> <sup>(hold some seconds)</sup></td>
+        <td>From launchers selector: Set default for game and start</td>
+    </tr>
+    <tr>
+        <td><kbd>A</kbd><sup>(tap)</sup> + <kbd>R</kbd> <sup>(hold some seconds)</sup></td>
+        <td>From launchers selector: Set default for system and start</td>
     </tr>
     <tr>
         <td colspan=2>
@@ -80,35 +84,35 @@
         <td>Save and power off (available if "Resume at boot" is enabled in the System Tools app).</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>START</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>START</kbd></td>
         <td>Save and exit to MainUI</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>L</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>L</kbd></td>
         <td>Rewind (requires enabling in Retroarch, impacts performance)</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>R</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>R</kbd></td>
         <td>Toggle fast forward</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>L2</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>L2</kbd></td>
         <td>Load state</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>R2</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>R2</kbd></td>
         <td>Save state</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>LEFT</kbd> / <kbd>RIGHT</kbd></td>
         <td>Select save slot</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>UP</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>UP</kbd></td>
         <td>Triggers a Retroarch screenshot</td>
     </tr>
     <tr>
-        <td><kbd>SELECT</kbd> + <kbd>X</kbd></td>
+        <td><kbd>MENU</kbd> + <kbd>X</kbd></td>
         <td>Toggle FPS display (Frame per second)</td>
     </tr>
     <tr>
