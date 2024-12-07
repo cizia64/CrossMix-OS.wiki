@@ -29,7 +29,7 @@
         <td>Displays list of alternative launch options/cores</td>
     </tr>
     <tr>
-        <td><kbd>A</kbd> + <kbd>L/R</kbd> <sup>(hold until loading icon)</sup></td>
+        <td><kbd>A</kbd><sup>(tap)</sup> + <kbd>L/R</kbd> <sup>(hold until loading icon)</sup></td>
         <td>Sets default launch option for current emulator</td>
     </tr>
     <tr>
