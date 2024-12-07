@@ -25,6 +25,14 @@
         <td>Cancel resume at boot (press until the 3 blue LED flashes)</td>
     </tr>
     <tr>
+        <td><kbd>X</kbd> <sup>(on Games list)</sup></td>
+        <td>Displays list of alternative launch options/cores</td>
+    </tr>
+    <tr>
+        <td><kbd>A</kbd> + <kbd>L/R</kbd> <sup>(hold until loading icon)</sup></td>
+        <td>Sets default launch option for current emulator</td>
+    </tr>
+    <tr>
         <td colspan=2>
                                                                                                                                                                                                   
         </td>
