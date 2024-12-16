@@ -325,6 +325,24 @@ Currently, there's no fix due to MainUI being closed source however there are va
 </details>
 
 
+### The `_Updates` folder is using a lot of space on my SD card. Can I delete it?</u>
+
+<details>
+<summary align="right"><i>Click to see answer</i></summary>
+<table><td>
+
+The `_Updates` folder contains backups of previous CrossMix version files.
+
+Normally, all saves and save states have been migrated during the automated update process.
+
+After an update, it is recommended to keep the backup for some time. Once you have spent some time on CrossMix and verified that all your saves and settings are functional, you can delete the backups in the `_Update` directory to free up storage space on your SD card.
+
+![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
+</td></table>
+<p>&nbsp;</p>
+</details>
+
+
 <p>&nbsp;</p>
 
 ## <sup><img align="left" src="https://user-images.githubusercontent.com/44569252/189906120-248301c7-373e-482c-9c67-11f0faab9f39.png" width="54"></sup>Saves
