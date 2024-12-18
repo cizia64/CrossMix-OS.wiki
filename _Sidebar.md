@@ -38,22 +38,22 @@
 
 <details><summary>CrossMix Apps</summary>
 
-  * [System Tools](#system-tools)
-  * [SSH](#ssh)
-  * [FTP](#ftp)
-  * [HTTP file server](#http-file-server)
-  * [SAMBA file server](#samba-file-server)
-  * [Telnet](#telnet)
-  * [Scraper](#scraper)
-  * [Video player](#video-player)
-  * [Music player](#music-player)
-  * [EmuCleaner](#emucleaner)
-  * [Bootlogo](#bootlogo)
-  * [Screen Recorder](#screen-recorder)
-  * [Moonlight](#moonlight)
-  * [PortMaster](#portmaster)
-  * [USB Storage Mount](#usb-storage-mount)
-  * [Random Game Picker](#random-game-picker)
+  * [System Tools](./apps#system-tools)
+  * [SSH](./apps#ssh)
+  * [FTP](./apps#ftp)
+  * [HTTP file server](./apps#http-file-server)
+  * [SAMBA file server](./apps#samba-file-server)
+  * [Telnet](./apps#telnet)
+  * [Scraper](./apps#scraper)
+  * [Video player](./apps#video-player)
+  * [Music player](./apps#music-player)
+  * [EmuCleaner](./apps#emucleaner)
+  * [Bootlogo](./apps#bootlogo)
+  * [Screen Recorder](./apps#screen-recorder)
+  * [Moonlight](./apps#moonlight)
+  * [PortMaster](./apps#portmaster)
+  * [USB Storage Mount](./apps#usb-storage-mount)
+  * [Random Game Picker](./apps#random-game-picker)
 
 </details>
 
@@ -63,10 +63,10 @@
 
 <details><summary>FAQ sections</summary>
 
-* [Organizing games](#organizing-games)
-* [Troubleshooting](#troubleshooting)
-* [Saves](#saves)
-* [Emulator settings](#emulator-settings)
+* [Organizing games](./FAQ#organizing-games)
+* [Troubleshooting](./FAQ#troubleshooting)
+* [Saves](./FAQ#saves)
+* [Emulator settings](./FAQ#emulator-settings)
 
 </details>
 
