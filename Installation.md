@@ -73,7 +73,8 @@ It can take a couple of minutes depending on the size and speed of the card and 
 ## CrossMix installation
 
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for `CrossMix-OS_v1.x.x.zip`)
-- Extract the archive to the root of your formatted SD card.
+- Extract the archive.
+- Copy the contents of this folder to the root of your SD card. Consider using an application like Teracopy to do this (15 min vs 4 hours when compared to Explorer).
 - Copy your BIOS files into the `BIOS` folder (on stock SD card copy it from `RetroArch/.retroarch/system` to `BIOS` folder)
 - Copy your own ROMs into the `Roms` folder. If you want to keep roms from stock SD card, copy the content of each `Roms` subfolder from stock SD card one by one, some rom paths are different from Stock so if you don't find the target folder or if you have any doubts, find the right path in [CrossMix emulator list](Emulators). *(Some examples of rom path changes : PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO)*
 - Insert your SD card into your TrimUI Smart Pro and start CrossMix-OS. *(the first boot is a little longer than usual to setup some components like PortMaster)*

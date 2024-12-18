@@ -83,6 +83,9 @@ This procedure explains hox to convert your cue + bin files to chd:
 **PortMaster toolchain:**
 - https://portmaster.games/docker.html#64-bit-arm
 
+**Golang Trimui Smart Pro Toolchain:**
+- https://github.com/anibaldeboni/trimui-smart-pro-toolchain
+
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Steps to add a new emulator in CrossMix-OS
