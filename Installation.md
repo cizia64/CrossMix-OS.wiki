@@ -73,8 +73,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 ## CrossMix installation
 
 - Download the [latest release of CrossMix-OS](https://github.com/cizia64/CrossMix-OS/releases/latest) (in the "assets", at the bottom of the release page, look for `CrossMix-OS_v1.x.x.zip`)
-- Extract the archive.
-- Copy the contents of this folder to the root of your SD card. Consider using an application like Teracopy to do this (15 min vs 4 hours when compared to Explorer).
+- Extract the archive directly on your SD card. Consider using an application like 7-zip to do this (often faster than Explorer). Using an USB 3.0 or USB-C SD card reader can improve the copy time.
 - Copy your BIOS files into the `BIOS` folder (on stock SD card copy it from `RetroArch/.retroarch/system` to `BIOS` folder)
 - Copy your own ROMs into the `Roms` folder. If you want to keep roms from stock SD card, copy the content of each `Roms` subfolder from stock SD card one by one, some rom paths are different from Stock so if you don't find the target folder or if you have any doubts, find the right path in [CrossMix emulator list](Emulators). *(Some examples of rom path changes : PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO)*
 - Insert your SD card into your TrimUI Smart Pro and start CrossMix-OS. *(the first boot is a little longer than usual to setup some components like PortMaster)*
@@ -84,15 +83,25 @@ It can take a couple of minutes depending on the size and speed of the card and 
 # **To update from a previous CrossMix Version**
 - Run a check disk on your SD card first (as there are many bad SD cards, it's always a good idea to check for errors with [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) on Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) on linux or [Disk Utility](https://support.apple.com/en-us/102611) on Mac) (use a genuine, name-brand SD card and not the stock one sold with your console)
 - Copy the archive "CrossMix-OS_v1.x.x.zip" (⚠ archive not extracted ⚠) on SD card root
-- ⚠ Update the file `_FirmwareCheck.sh` located in `System/starts` with the new version from the archive "CrossMix-OS_v1.x.x.zip" or [from here](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/starts/_FirmwareCheck.sh)⚠.
+- ⚠ Update the file `crossmix_update.sh` located in `System/usr/trimui/scripts/` with the new version from the archive "CrossMix-OS_v1.x.x.zip" or [from here](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/usr/trimui/scripts/crossmix_update.sh)⚠.
+- if you are using an old version of CrossMix (v1.0.0 or v1.1.0) then also update the file `_FirmwareCheck.sh` located in `System/starts` with the new version from the archive "CrossMix-OS_v1.x.x.zip" or [from here](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/starts/_FirmwareCheck.sh)⚠.
 - At reboot the update will be automatically installed
 
-> ### Notes about the automatic update:
-> 
+# **To update with OTA application**
+
+CrossMix features an OTA (Over-The-Air) update tool for easy updates directly on your device. Keep in mind that CrossMix updates are large (around 2GB), so ensure your device is fully charged or connected to a power source and positioned close to your Wi-Fi router.
+
+Various issues may cause the OTA process to fail, such as poor internet connectivity, weak Wi-Fi signal, SD card file system corruption or SD card quality... So if you encounter difficulties with the OTA update, please use the manual steps above to prepare the update from your computer.
+
+---
+
+> ### Notes about CrossMix updates:
+> Installing CrossMix requires a total of 7GB of free space on your SD card. If you don’t have enough space available, you can temporarily move your largest ROMs to your computer. Proceed with the update, and once you’ve confirmed that it was successful, you can delete the update archive and the backup to reclaim your free space.
 > The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
 > 
 > The following folders are not altered during the update: 
 > ```
+> - SDCARD/_Updates
 > - SDCARD/Data
 > - SDCARD/BIOS
 > - SDCARD/Best
@@ -104,7 +113,7 @@ It can take a couple of minutes depending on the size and speed of the card and 
 > 
 > The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied from the backup to the new installation.
 > 
-> After an update, it is recommended to keep this `_Updates` folder for some time. Once you have spent some time on CrossMix and verified that all your saves are functional, you can delete this `_update` directory to free up storage space on your SD card.
+> After an update, it is recommended to keep this `_Updates` folder for some time. Once you have spent some time on CrossMix and verified that all your saves and settings are functional, you can delete this `_update` directory to free up storage space on your SD card.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
