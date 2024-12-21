@@ -122,6 +122,7 @@
     </tr>
 </table>
 
+> Note: Starting with CrossMix v1.3.0, <kbd>MENU</kbd> has replaced <kbd>SELECT</kbd> as the default hotkey.
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
