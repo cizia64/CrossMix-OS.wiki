@@ -91,6 +91,8 @@ It can take a couple of minutes depending on the size and speed of the card and 
 
 CrossMix features an OTA (Over-The-Air) update tool for easy updates directly on your device. Keep in mind that CrossMix updates are large (around 2GB), so ensure your device is fully charged or connected to a power source and positioned close to your Wi-Fi router.
 
+Take a look to the notes below about the space required and the tips. Note that the OTA update will take 15 minutes minimum but can be significantly longer depending your connection speed (40 minutes at 0.8MB/s).
+
 Various issues may cause the OTA process to fail, such as poor internet connectivity, weak Wi-Fi signal, SD card file system corruption or SD card quality... So if you encounter difficulties with the OTA update, please use the manual steps above to prepare the update from your computer.
 
 ---
