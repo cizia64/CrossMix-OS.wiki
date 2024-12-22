@@ -98,6 +98,25 @@ Various issues may cause the OTA process to fail, such as poor internet connecti
 ---
 
 > ### Notes about CrossMix updates:
+
+> if you have the message "CrossMix-OS update v.x.x.x found. Not enough space on internal storage to update."
+> Your internal storage is saturated (this is on firmware side, not on SD card side), free up some space on rootFS / internal storage then try again.
+> This problem often happen after the use of a port from PortMaster not well configured but it's not the only explanation possible.
+> **The easiest way to fix this problem is to flash your firmware again:**
+> [Download it](https://github.com/trimui/firmware_smartpro/releases/download/v1.0.4-20230413-hotfix/trimui_tg5040_20240413_v1.0.4_hotfix6.7z), copy \`trimui\_tg5040.awimg\` at the root of your SD card and boot with VOL- pressed.
+>  If you are an advanced user, you can type this command in ssh :
+```
+    df -h > /mnt/SDCARD/diag.log
+    echo ------------------------ >> /mnt/SDCARD/diag.log
+    find / -size +10000k -not -path "/mnt/SDCARD/*" -not -path "/overlay/*" -exec ls -lh {} \; >> /mnt/SDCARD/diag.log   
+    echo ------------------------ >> /mnt/SDCARD/diag.log
+    ls -lh /usr/bin/poweroff >> /mnt/SDCARD/diag.log
+```
+> This log file will allow you to see why your internal storage is saturated, it is often due to a port from PortMaster, you can also remove the biggest files manually from SSH.
+> And then send us diag.log from your sd card (we are very interested by this file to understand the source of the problem, we could fix it automatically if it is a common issue).
+
+---
+
 > Installing CrossMix requires a total of 7GB of free space on your SD card. If you don’t have enough space available, you can temporarily move your largest ROMs to your computer. Proceed with the update, and once you’ve confirmed that it was successful, you can delete the update archive and the backup to reclaim your free space.
 > The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
 > 
