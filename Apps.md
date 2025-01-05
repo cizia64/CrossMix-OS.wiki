@@ -174,15 +174,15 @@ Go in `System Tools` -> `NETWORK` -> `SFTPGo` -> `SFTPGo Server - enable`
 ## Logging in
 Once you've activated SFTPGo in System Tools you'll now be able to browse to the IP address of your device. The default port is 8080.
 
-You can simply use "TSP" as target network address otherwise you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
+You can simply use "TSP" as target network address otheriwse you'll need the IP of the device, found below `System Tools` -> `NETWORK` -> `Display IP`
 
-Open up your favorite web browser and browse to  http://TSP:8080 !
+Open up your favourite web browser and browse to  http://TSP:8080 !
 
 ## Authentication help
 
-  > Default username: `trimui`
+  > Default username: `admin`
 
-  > Default password: `trimui` 
+  > Default password: `admin` 
 
 
 ## Security
@@ -211,7 +211,7 @@ The Samba is a file sharing protocol that provides integrated sharing of files a
 
 ## Activating
 
-For easy use we recommend to use SMB without authentication:
+For easy use we recommend to use SMB without authentification:
 Go in `System Tools` -> `NETWORK` -> `SMB` -> `SMB Server - enable`
 > It is not recommended you let SMB without password enabled on an insecure WIFI network that is open or public.
 
