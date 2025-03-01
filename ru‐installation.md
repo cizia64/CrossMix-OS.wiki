@@ -79,7 +79,7 @@ CrossMix-OS не требует обновления прошивки перед
 - Вставьте вашу SD-карту в ваш TrimUI Smart Pro и запустите CrossMix-OS. *(первый запуск может занять немного больше времени, чем обычно, для настройки некоторых компонентов, таких как PortMaster)*
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
-# **Для обновления с предыдущей версии CrossMix**
+# **Обновление с предыдущей версии CrossMix**
 - Сначала выполните проверку диска на вашей SD-карте (так как существует много плохих SD-карт, всегда полезно проверить на ошибки с помощью [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) на Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) на Linux или [Disk Utility](https://support.apple.com/en-us/102611) на Mac) (используйте оригинальную SD-карту от известного бренда, а не ту, что идет в комплекте с вашей консолью)
 - Скопируйте архив "CrossMix-OS_v1.x.x.zip" (⚠ архив не извлекать ⚠) в корень SD-карты
 - ⚠ Обновите файл crossmix_update.sh, расположенный в System/usr/trimui/scripts/, новой версией из архива "CrossMix-OS_v1.x.x.zip" или [отсюда](https://raw.githubusercontent.com/cizia64/CrossMix-OS/main/System/usr/trimui/scripts/crossmix_update.sh)⚠.
@@ -116,10 +116,10 @@ CrossMix включает инструмент обновления OTA (Over-Th
 
 ---
 
-> Installing CrossMix requires a total of 7GB of free space on your SD card. If you don’t have enough space available, you can temporarily move your largest ROMs to your computer. Proceed with the update, and once you’ve confirmed that it was successful, you can delete the update archive and the backup to reclaim your free space.
-> The decompression time is around 4 minutes with a good SD card (it can be longer depending the SD quality).
+> Установка CrossMix требует всего 7 ГБ свободного места на вашей SD-карте. Если у вас недостаточно места, вы можете временно перенести ваши самые большие ROM-файлы на компьютер. После этого выполните обновление, и как только вы убедитесь, что оно прошло успешно, вы можете удалить архив обновления и резервную копию, чтобы вернуть свободное место.
+> Время распаковки составляет около 4 минут при использовании хорошей SD-карты (может быть дольше в зависимости от качества карты).
 > 
-> The following folders are not altered during the update: 
+> Следующие папки не изменяются во время обновления:
 > ```
 > - SDCARD/_Updates
 > - SDCARD/Data
@@ -129,35 +129,35 @@ CrossMix включает инструмент обновления OTA (Over-Th
 > - SDCARD/Roms
 > ```
 > 
-> The automatic update process will move your previous files in `SDCARD/_Updates` folder. You'll also find the migration log in this directory.
+> Процесс автоматического обновления переместит ваши предыдущие файлы в папку `SDCARD/_Updates.` Также вы найдете журнал миграции в этой директории.
 > 
-> The saves/savestates from Retroarch, PPSSPP, Drastic are automatically copied from the backup to the new installation.
+> Сохранения/состояния сохранений из Retroarch, PPSSPP, Drastic автоматически копируются из резервной копии в новую установку.
 > 
-> After an update, it is recommended to keep this `_Updates` folder for some time. Once you have spent some time on CrossMix and verified that all your saves and settings are functional, you can delete this `_update` directory to free up storage space on your SD card.
+> После обновления рекомендуется оставить папку `_Updates` на некоторое время. Как только вы проведете некоторое время на CrossMix и убедитесь, что все ваши сохранения и настройки работают корректно, вы можете удалить эту папку `_Updates`, чтобы освободить место на вашей SD-карте.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
-# **To migrate from an another OS version (Stock/Tomato)**
+# **Миграция из другой версии OS (Stock/Tomato)**
 
-You can't just override the files to have a good result. Do not use the stock SD card (otherwise you'll have corruption of filesystem very often and loosing files). 
-This procedure is to migrate to CrossMix on a guenuine SD card which is already used for another OS. The process is similar with a separate/dedicated SD card except that you copy the stock files from the initial SD card instead of "\_Mybackup" folder.
+Нельзя просто перезаписать файлы для получения хорошего результата. Не используйте стандартную SD-карту (иначе часто будет происходить повреждение файловой системы и потеря файлов). 
+Эта процедура предназначена для миграции на CrossMix на оригинальной SD-карте, которая уже используется для другой операционной системы. Процесс аналогичен для отдельной/выделенной SD-карты, за исключением того, что вы копируете стандартные файлы с начальной SD-карты вместо папки "\_Mybackup".
 
 
-* Run a check disk on your SD card first (many SD card filesystem are already partially corrupted before installing so it's always a good idea to check for errors with scandisk or [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) on Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) on linux or [Disk Utility](https://support.apple.com/en-us/102611) on Mac) 
-* create a folder called "\_Mybackup" for example and put all your existing files/folders in it. You now have only one folders on your SD card.
-* extract the CrossMix archive on your SD card root.
-* copy your BIOS files into the BIOS folder (on stock SD card copy it from `/_Mybackup/RetroArch/.retroarch/system to BIOS folder` to `/BIOS`)
-* move Roms folders **but don't import roms folders which are not coming from CrossMix** ! Some name are different: PPSSPP -> PSP , OPERA -> PANASONIC , PICO8 -> PICO (so for example copy the content of `_Mybackup/Roms/PPSSPP/*` in `Roms/PSP`, if you don't find the target folder or if you have any doubts, find the right path in [CrossMix emulator list](Emulators))
-* Insert your SD card into your TrimUI Smart Pro and boot the console.
-* Refresh roms
+* Сначала выполните проверку диска на вашей SD-карте (многие файловые системы SD-карт уже частично повреждены до установки, поэтому всегда полезно проверить наличие ошибок с помощью scandisk или [chkdsk](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?tabs=event-viewer#examples) на Windows, [fsck](https://doc.ubuntu-fr.org/dosfsck) на Linux или or [Disk Utility](https://support.apple.com/en-us/102611) а Mac) 
+* Создайте папку с именем "\_Mybackup", например, и поместите в неё все ваши существующие файлы/папки. Теперь у вас будет только одна папка на вашей SD-карте.
+* Извлеките архив CrossMix в корень вашей SD-карты..
+* Скопируйте свои BIOS файлы в папку BIOS (на стандартной SD-карте скопируйте их из `/_Mybackup/RetroArch/.retroarch/system` в папку `/BIOS`).
+* mПереместите папки Roms но не импортируйте папки ромов, которые не идут от CrossMix! Некоторые имена могут отличаться: PPSSPP -> PSP, OPERA -> PANASONIC, PICO8 -> PICO (например, скопируйте содержимое _Mybackup/Roms/PPSSPP/* в Roms/PSP, если вы не находите целевую папку или если у вас есть сомнения, найдите правильный путь [CrossMix emulator list](Emulators))
+* Вставьте вашу SD-карту в TrimUI Smart Pro и включите консоль.
+* Обновите Ромы
 
-> **About saves and save states:**
+> **О сохранениях и состояниях сохранений:**
 > 
-> * The save states made with the in game menu are contained in Roms folder, most of them should work directly except if the core is different: in this case the content folder will not have the same name.
-> * if you really need some save and save states from Retroarch the paths have changed for a more clean organization. It's probably easier to make a save with the in game menu before migrate to CrossMix, otherwise the migration is manual: the base folder is the same (`RetroArch\.retroarch\saves` and `RetroArch\.retroarch\states`) but on CrossMix it is `RetroArch\.> retroarch\saves\**RomFolderName**\**Corename**` .
+> * Состояния сохранений, созданные через меню игры, находятся в папке Roms. Большинство из них должны работать напрямую, если только ядро не изменено: в этом случае папка с контентом будет иметь другое имя.
+> * Если вам действительно нужны сохранения и состояния сохранений из Retroarch, пути были изменены для более чистой организации. Вероятно, проще создать сохранение через меню игры перед миграцией в CrossMix, в противном случае миграция будет вручную: базовая папка та же (`RetroArch\.retroarch\saves` и `RetroArch\.retroarch\states`) но в CrossMix она будет выглядеть как `RetroArch\.> retroarch\saves\**RomFolderName**\**Corename**` .
 > 
-> For example : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` wil go into : `RetroArch\.retroarch\saves\GB\Gambatte`
+> например : `RetroArch\.retroarch\saves\001 Donkey Kong Land.srm` будет лежать по пути : `RetroArch\.retroarch\saves\GB\Gambatte`
 
 
 
@@ -167,10 +167,10 @@ This procedure is to migrate to CrossMix on a guenuine SD card which is already 
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
-| Previous: [[Home]] |                                              <sup><a href="#page-top">Back to top</a></sup>                                                 | Next up: [[Emulators]]
+| Предыдущее: [[Домой](./ru-wiki)] |                                              <sup><a href="#page-top">Наверх</a></sup>                                                 | Дальше: [[Эмуляторы](./ru-emulators)]
 |---------------------------|---------------------------|---------------------------|
 
 &nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;
 
 
-<p align="center"><sup><a href="#page-top">Back to top</a></sup></p>
+<p align="center"><sup><a href="#page-top">Наверх</a></sup></p>
