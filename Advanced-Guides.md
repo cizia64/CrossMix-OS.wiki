@@ -74,6 +74,12 @@ This procedure explains hox to convert your cue + bin files to chd:
 **Official TrimUI Toolchain:**
 - https://github.com/trimui/toolchain_sdk_smartpro/releases
 
+**CrossMix Toolchain:**
+- https://github.com/cizia64/CrossMix-OS/tree/main/_assets/toolchain
+
+**Maxwell-SS's Trimui Smart Pro Build System:** (includes a sample app to compile)
+- https://github.com/Maxwell-SS/trimui-smart-pro-build-system
+
 **Shaun (minUI) Toolchain:**
 - https://github.com/shauninman/union-tg5040-toolchain
 
