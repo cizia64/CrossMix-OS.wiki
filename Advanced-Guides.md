@@ -92,6 +92,9 @@ This procedure explains hox to convert your cue + bin files to chd:
 **Golang Trimui Smart Pro Toolchain:**
 - https://github.com/anibaldeboni/trimui-smart-pro-toolchain
 
+**Create debian based aarch64 chroots on linux (by Christian Haitian):**
+https://github.com/christianhaitian/arkos/wiki/Building#to-create-debian-based-chroots-in-a-linux-environment
+
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 ## Steps to add a new emulator in CrossMix-OS
