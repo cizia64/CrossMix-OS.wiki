@@ -115,6 +115,27 @@ https://github.com/christianhaitian/arkos/wiki/Building#to-create-debian-based-c
 - run _assets\scripts\gitkeep_generator.ps1 (to keep empty folders in Github)
 - Document this new emulator in wiki emulators section (in table and in detailed description below the tables)
 
+## Running Love2D Games from a Remote Session
+
+Crossmix comes with love2d runtime out of the box so, as long as the necessary environment variables are set, your game will run just fine.
+
+```
+#!/bin/sh
+
+controlfolder=/mnt/SDCARD/Apps/PortMaster/PortMaster
+
+source $controlfolder/device_info.txt
+source $controlfolder/control.txt
+source $controlfolder/runtimes/love_11.5/love.txt
+
+$LOVE_RUN <path-to-love-file-or-folder>
+```
+
+**NOTE** When running this from a remote session, you might need to stop the MainUI, otherwise booth programs will be trying to write to the Display and you will get a blinking effect.
+
+`killall -9 runtrimui.sh MainUI`
+
+**NOTE** There might be a better solution to the problem above. 
 
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
