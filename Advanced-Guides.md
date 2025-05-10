@@ -10,6 +10,7 @@ Table of Contents
 * [Devs](#devs)
   * [TrimUI Smart Pro toolchains](#trimui-smart-pro-toolchains)
   * [Steps to add a new emulator in CrossMix\-OS](#steps-to-add-a-new-emulator-in-crossmix-os)
+  * [Running Love2D Games from a Remote Session](#running-love2d-games-from-a-remote-session)
 * [Content creators](#content-creators)
   * [Help on theme creation](#help-on-theme-creation)
   * [Create a new icon pack](#create-a-new-icon-pack)
