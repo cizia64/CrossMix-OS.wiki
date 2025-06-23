@@ -52,7 +52,7 @@
 - **Djware**: *Many [TrimUI apps](https://github.com/djware/TrimUITools).*
 - **Schmurtz** - *Thanks for his precious advice and his tools, Schmurtz helped me discover how to turn MainUI into System Tools, which was the first major component of CrossMix-OS! He also made the Screenscraper version of Scraper which has been integrated in CrossMix*
 - **tomato**, **flgr**, **kx230** - *For their daily advices and contributions.*
-- **TenLevels** *&* **Skylance**: *For their work on themes and their community animation.*
+- **Skylance**: *For his work on themes and his community animation.*
 - **Onion Team**:  *For their work on Onion-OS, a real source of inspiration for CrossMix-OS, including this documentation, which contains many elements from their awesome work.*
 - **anibaldeboni, thuan244, gabrielpsp and others**: *for translations.*
 - **[Tech Toy Tinker](https://techtoytinker.com/)** *&* **[Jutley](https://www.rghandhelds.com/)**: *active members of the TrimUI dev community and authors of Tomato OS*
