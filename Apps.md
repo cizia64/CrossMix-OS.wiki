@@ -26,6 +26,7 @@ System Tools is the core app of CrossMix-OS, enabling you to customize your OS t
 - [SMB](#SAMBA-file-server): network shares file server
 - [SSH](#SSH) server.
 - Syncthing server
+- Tailscale: private VPN
 - [Telnet](#Telnet) server
 - Display current IP.
 
