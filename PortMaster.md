@@ -9,34 +9,32 @@
   <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/logo.svg" width="400">
 </p>
 
-PortMaster is an awesome open source  project compatible with the TrimUI Smart Pro and included in CrossMix-OS.
-- It includes 235 open source and free games ("ready to run") directly downloadable from the PortMaster app.
-- It includes 180 open source game engines which allows to run games if you add your purchased assets.
+PortMaster is an awesome open source project which brings over 1000 games to open source consoles running ArkOS, AmberELEC, Rocknix, MuOS and Knulli. PortMaster is included in CrossMix-OS, however CrossMix-OS is not a supported platform so compatibility varies.
+
+- It includes hundreds of open source and free games ("ready to run") directly downloadable from the PortMaster app.
+- It also includes hundreds of open source game engines which allow you to run games if you add your purchased assets.
 
 Some themes of the PortMaster application:
 <p align="center">
   <img src="https://raw.githubusercontent.com/PortsMaster/PortMaster-Website/main/content/images/themes.gif" width="400">
 </p>
 
-
 The available game list is located here: https://portmaster.games/games.html
 
 To contribute to their project : https://opencollective.com/portmaster
 
-Due to the fact that ports are compiled for the TSP and not emulated the performances are generally very good, providing the best experience to rediscover your games.
+Due to the fact that ports are compiled for the console and not emulated the performances are generally very good, providing the best experience to rediscover your games.
 
-
-Currently the game compatibility is not perfect however CrossMix Team and PortMaster team are working together to improve it each day.
-
+Game compatibility is not perfect; if you have problems with a port, please contact the CrossMIX-OS team.
 
 ![bar](https://github.com/user-attachments/assets/730a4dd6-5f33-4274-9959-b188f3013142)
 
 
 ## About compatibility
 >
-> Why the PortMaster game list is smaller on the TSP compared to other compatible devices ?
+> Why the PortMaster game list is smaller on the TSP compared to other devices ?
 > 
-> The TSP doesn't include 32bits GPU libraries because AllWinner didn't provide it for this GPU. So ports which require GMloader or box86 are not possible at the current time.
+> CrossMix-OS is not directly supported by PortMaster. Also, the TSP doesn't include 32bits GPU libraries because AllWinner didn't provide it for this GPU. So ports which require GMloader or box86 are not possible at the current time.
 >
 > ---
 > You'll find here a [PortMaster compatibility list for the TSP](https://docs.google.com/spreadsheets/d/1oCGa4lMDsZD4V7A559urMNcVzCZluptY8lyFmE45w5o/edit?usp=sharing). 
