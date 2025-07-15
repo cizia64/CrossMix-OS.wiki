@@ -476,10 +476,23 @@ mpv launch scripts use gptokeyb to rebind controls into a classical keyboard (cr
 
 # Bootlogo
 
-- Choose and flash your own boot logo with basic verification (file size, format, resolution).
-- Add your own logos to `SDCARD/Apps/BootLogo/Images`.  
+Credits: Schmurtz
+BootLogo flash is available in "BootLogo" app
 
-**Note: this is not compatible with firmwares after 1.0.4 hotfix 6 (20240413)**
+- Choose and flash your own boot logo with basic verification (file size, format, resolution).
+- Add your own logos to `SDCARD/Apps/BootLogo/Images` then run BootLogo app (the import is automatic).
+
+The logo must be in .bmp format not exceeding 6 MB Ideally a resolution of 1280px by 720px. A larger dimension (width or length) is not possible.
+
+Additional information :
+
+Bootlogo app will check these parameters automatically :
+
+-    If the resolution is 1280x720 (less is OK, more will stop the flash process)
+-    Check if the file is really a BMP (bitmap) file (to avoid renaming with bad extension)
+-    Check if the file size is inferior to 6MB TrimUI default stock bootlogo is included. Press MENU -> Edit to hide the "_BootLogo" item in the emulator list.
+
+**Note: this is not compatible with firmware after 1.0.4 hotfix 6**
 
 # Screen Recorder
 
